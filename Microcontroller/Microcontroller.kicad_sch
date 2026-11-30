@@ -2358,6 +2358,30 @@
 			)
 		)
 	)
+	(global_label "RESET"
+		(shape input)
+		(at 119.38 77.47 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "54f708db-ca29-4e64-9611-4b78939d9272")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.38 68.7397 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "3.3V LDO"
 		(shape input)
 		(at 60.96 68.58 180)
