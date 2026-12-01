@@ -716,9 +716,24 @@
         "filename": "led_-_neopixel.kicad_sch",
         "name": "LED - Neopixel",
         "uuid": "7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
+      },
+      {
+        "filename": "3.3v_regulator.kicad_sch",
+        "name": "3.3V Regulator",
+        "uuid": "eb767c47-c1c4-4115-8c80-6b298c646c4b"
+      },
+      {
+        "filename": "input_protection.kicad_sch",
+        "name": "Input Protection",
+        "uuid": "50128044-d9ad-4702-ae52-e9213bbe377f"
+      },
+      {
+        "filename": "usb_type-c.kicad_sch",
+        "name": "USB Type-C",
+        "uuid": "be6c48e0-0d64-4c01-8f61-b623c47e871c"
       }
     ],
-    "used_designators": "#PWR1-6,C1-10,D1,J1-4,L1,R1-10,SW1-2,U1-4",
+    "used_designators": "#FLG1-3,#PWR1-14,C1-18,D1-4,J1-6,L1,Q1,R1-14,SW1-2,U1-6",
     "variants": []
   },
   "sheets": [
@@ -741,6 +756,18 @@
     [
       "7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2",
       "LED - Neopixel"
+    ],
+    [
+      "eb767c47-c1c4-4115-8c80-6b298c646c4b",
+      "3.3V Regulator"
+    ],
+    [
+      "50128044-d9ad-4702-ae52-e9213bbe377f",
+      "Input Protection"
+    ],
+    [
+      "be6c48e0-0d64-4c01-8f61-b623c47e871c",
+      "USB Type-C"
     ]
   ],
   "text_variables": {},
