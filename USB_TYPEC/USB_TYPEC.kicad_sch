@@ -1932,7 +1932,7 @@
 		)
 		(uuid "ea1ac5dd-8b86-4eda-8799-b894d0dc7b32")
 	)
-	(global_label "IO20"
+	(global_label "USB D+"
 		(shape input)
 		(at 146.05 57.15 0)
 		(fields_autoplaced yes)
@@ -1944,7 +1944,7 @@
 		)
 		(uuid "0151640a-1469-4bfd-ae2a-e683df8a80fa")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.3895 57.15 0)
+			(at 156.6552 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1956,7 +1956,7 @@
 			)
 		)
 	)
-	(global_label "IO19"
+	(global_label "USB D-"
 		(shape input)
 		(at 146.05 46.99 0)
 		(fields_autoplaced yes)
@@ -1968,7 +1968,7 @@
 		)
 		(uuid "852191ce-b3d5-4a6c-b9b9-111b9eeefceb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 153.3895 46.99 0)
+			(at 156.6552 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
