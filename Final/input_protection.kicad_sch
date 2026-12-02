@@ -2901,7 +2901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ed3e586-68cb-420a-b481-7f1ec94721ec")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG03"
 			(at 85.09 95.885 0)
 			(hide yes)
 			(show_name no)
@@ -2961,7 +2961,7 @@
 		(instances
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
