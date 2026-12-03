@@ -1458,6 +1458,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 80.01) (xy 182.88 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34ef5b5c-6a70-454f-b0eb-713304b0f764")
+	)
+	(wire
+		(pts
 			(xy 87.63 73.66) (xy 82.55 73.66)
 		)
 		(stroke
@@ -1538,16 +1548,6 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 69.85) (xy 182.88 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5a5830c7-08fb-485e-9055-1aeb9a706071")
-	)
-	(wire
-		(pts
 			(xy 123.19 76.2) (xy 144.78 76.2)
 		)
 		(stroke
@@ -1555,16 +1555,6 @@
 			(type default)
 		)
 		(uuid "601ea3c7-6949-437f-9436-97a9bae58a0f")
-	)
-	(wire
-		(pts
-			(xy 158.75 80.01) (xy 182.88 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6593f98f-61d4-4e03-8891-f7db421affa9")
 	)
 	(wire
 		(pts
@@ -1615,6 +1605,16 @@
 			(type default)
 		)
 		(uuid "906bc4c3-7ffe-478a-968d-54cd626796ef")
+	)
+	(wire
+		(pts
+			(xy 158.75 69.85) (xy 182.88 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96b40f8e-e9f0-45ac-a40f-06cb99093f32")
 	)
 	(wire
 		(pts
@@ -1778,7 +1778,7 @@
 	)
 	(global_label "USB D+"
 		(shape input)
-		(at 182.88 69.85 0)
+		(at 182.88 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1788,7 +1788,7 @@
 		)
 		(uuid "21375e3e-0bfa-46a1-9a3f-205ce0cd555e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.4852 69.85 0)
+			(at 193.4852 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1826,7 +1826,7 @@
 	)
 	(global_label "USB D-"
 		(shape input)
-		(at 182.88 80.01 0)
+		(at 182.88 69.85 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1836,7 +1836,7 @@
 		)
 		(uuid "db0c9d5a-e4e7-4467-9ef5-ab2e74d3c273")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.4852 80.01 0)
+			(at 193.4852 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
