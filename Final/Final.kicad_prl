@@ -7,8 +7,8 @@
     "hidden_nets": [
       "3.3V RAIL",
       "RESET",
-      "5V RAIL",
       "GND",
+      "6-12V",
       "GPIO1",
       "GPIO2",
       "GPIO3",
@@ -31,7 +31,6 @@
       "RX",
       "5V DC",
       "USB PWR",
-      "3.3V LDO",
       "USB D-",
       "USB D+"
     ],
@@ -107,6 +106,8 @@
       false,
       false,
       false,
+      false,
+      false,
       false
     ],
     "col_order": [
@@ -119,7 +120,9 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ],
     "col_widths": [
       174,

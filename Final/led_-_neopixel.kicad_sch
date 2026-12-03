@@ -431,57 +431,38 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Logic_LevelTranslator:SN74LV1T34DBV"
+		(symbol "SN74LV1T34DBVR:SN74LV1T34DBVRG4"
+			(pin_names
+				(offset 1.016)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 5.08 6.35 0)
+				(at -12.7 11.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left bottom)
 				)
 			)
-			(property "Value" "SN74LV1T34DBV"
-				(at 5.08 3.81 0)
+			(property "Value" "SN74LV1T34DBVRG4"
+				(at -12.7 -14.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-				(at 16.51 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
-				(at -10.16 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-23-5"
+			(property "Footprint" "SN74LV1T34DBVRG4:SOT95P280X145-5N"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -490,9 +471,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_keywords" "single buffer level shift"
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SN74LV1T34DBVRG4_Texas_Instruments.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -501,9 +483,10 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(property "ki_fp_filters" "SOT?23*"
+			(property "Description" "Single Power Supply BUFFER Logic Level Shifter (no enable)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -512,145 +495,167 @@
 					(font
 						(size 1.27 1.27)
 					)
+					(justify bottom)
 				)
 			)
-			(symbol "SN74LV1T34DBV_0_1"
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SN74LV1T34DBVRG4_Texas_Instruments.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "SN74LV1T34DBVRG4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "SOT-23-5 Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/SN74LV1T34DBVRG4/Texas+Instruments/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "SN74LV1T34DBVRG4_0_0"
 				(rectangle
-					(start -5.08 5.08)
-					(end 5.08 -5.08)
+					(start -12.7 -10.16)
+					(end 12.7 10.16)
 					(stroke
-						(width 0.254)
+						(width 0.41)
 						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -0.762 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SN74LV1T34DBV_1_1"
-				(polyline
-					(pts
-						(xy -0.762 -0.762) (xy -0.762 0.762) (xy 1.016 0) (xy -0.762 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 2.54 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
+				(pin bidirectional line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "N.C."
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "1"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
+					(at -17.78 2.54 0)
+					(length 5.08)
 					(name "A"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "2"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at 0 -7.62 90)
-					(length 2.54)
+					(at 17.78 -7.62 180)
+					(length 5.08)
 					(name "GND"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "3"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin output line
-					(at 7.62 0 180)
-					(length 2.54)
+					(at 17.78 2.54 180)
+					(length 5.08)
 					(name "Y"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "4"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 				)
 				(pin power_in line
-					(at 0 7.62 270)
-					(length 2.54)
+					(at 17.78 7.62 180)
+					(length 5.08)
 					(name "VCC"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
 					(number "5"
 						(effects
 							(font
-								(size 1.27 1.27)
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -775,34 +780,28 @@
 		)
 	)
 	(junction
+		(at 146.05 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "15a90f2d-e210-4dc8-a362-7757014101b4")
+	)
+	(junction
 		(at 161.29 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2d9afcd2-b245-43d0-a13c-c4be28240881")
 	)
 	(junction
-		(at 127 90.17)
+		(at 149.86 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "5786fea0-afb5-4fc6-88b0-c42a7c0206f9")
+		(uuid "86f98c0f-46f9-43d5-b4b8-2e92d686ab07")
 	)
 	(junction
-		(at 127 118.11)
+		(at 149.86 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "850ed49b-b5ff-49c6-a2a2-47ffd03a063b")
-	)
-	(junction
-		(at 127 77.47)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87dfdd8d-dfb6-44d9-8983-ca50f88f1dc4")
-	)
-	(junction
-		(at 127 121.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad1a246f-baba-44ab-9b57-ab42e981bb1f")
+		(uuid "88edd1d5-91e5-43d0-b570-12afd8698751")
 	)
 	(junction
 		(at 161.29 118.11)
@@ -810,29 +809,39 @@
 		(color 0 0 0 0)
 		(uuid "b2fad5ec-4416-41cd-a9e5-4643e1b24c30")
 	)
+	(junction
+		(at 149.86 121.92)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef6ede3d-7872-4620-a275-d17614728199")
+	)
+	(no_connect
+		(at 110.49 107.95)
+		(uuid "ab24e226-389e-4b93-b8e9-77c1a44d6735")
+	)
 	(no_connect
 		(at 168.91 102.87)
 		(uuid "bbad19f6-92a7-4f86-8c0b-1bbf7080d684")
 	)
 	(wire
 		(pts
-			(xy 127 90.17) (xy 127 95.25)
+			(xy 146.05 121.92) (xy 161.29 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "105a6e70-88f7-438e-b7c9-08f05f52442a")
+		(uuid "0ee7afa4-159b-4b93-af5a-085e8525b537")
 	)
 	(wire
 		(pts
-			(xy 127 77.47) (xy 161.29 77.47)
+			(xy 146.05 102.87) (xy 153.67 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "282f096c-5b48-4788-a394-efde781961fd")
+		(uuid "13e13353-228f-4f28-aa3d-72b54b93203a")
 	)
 	(wire
 		(pts
@@ -846,13 +855,13 @@
 	)
 	(wire
 		(pts
-			(xy 127 77.47) (xy 127 90.17)
+			(xy 146.05 113.03) (xy 146.05 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4e7e8baf-2e23-40c0-a253-bc0509d0d9ea")
+		(uuid "5fb622c1-cc8b-4754-a3c9-181dcca29f62")
 	)
 	(wire
 		(pts
@@ -876,16 +885,6 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 90.17) (xy 127 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "81fcec56-c431-475e-9ce1-4933490d0f4c")
-	)
-	(wire
-		(pts
 			(xy 181.61 88.9) (xy 161.29 88.9)
 		)
 		(stroke
@@ -893,36 +892,6 @@
 			(type default)
 		)
 		(uuid "88d938b7-7818-40f8-9a8f-a4d791494711")
-	)
-	(wire
-		(pts
-			(xy 127 110.49) (xy 127 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89a85a9a-fcc4-4f8f-84fe-d6f2a9fb6f10")
-	)
-	(wire
-		(pts
-			(xy 111.76 106.68) (xy 111.76 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8bf2c315-7337-42f9-84a0-6dda18dc980d")
-	)
-	(wire
-		(pts
-			(xy 111.76 118.11) (xy 127 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cc329b0-de43-4268-9868-08959b0eb939")
 	)
 	(wire
 		(pts
@@ -936,23 +905,23 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 121.92) (xy 127 121.92)
+			(xy 149.86 77.47) (xy 149.86 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae821873-6e93-449d-a7f1-b3ab6b3d1bd9")
+	)
+	(wire
+		(pts
+			(xy 91.44 121.92) (xy 146.05 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "af75bd07-6d35-41a8-8500-244e890e63f1")
-	)
-	(wire
-		(pts
-			(xy 127 118.11) (xy 127 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b148fcb9-541f-4e96-8836-c408c4410f68")
 	)
 	(wire
 		(pts
@@ -976,16 +945,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 102.87) (xy 153.67 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c366a380-2279-455f-b3c8-db06547911b5")
-	)
-	(wire
-		(pts
 			(xy 161.29 88.9) (xy 161.29 95.25)
 		)
 		(stroke
@@ -996,17 +955,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 121.92) (xy 161.29 121.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6746a09-6b95-4a8d-8ba2-76bf7d4fb243")
-	)
-	(wire
-		(pts
-			(xy 111.76 114.3) (xy 111.76 118.11)
+			(xy 149.86 113.03) (xy 149.86 121.92)
 		)
 		(stroke
 			(width 0)
@@ -1016,7 +965,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 77.47) (xy 127 77.47)
+			(xy 95.25 77.47) (xy 161.29 77.47)
 		)
 		(stroke
 			(width 0)
@@ -1026,13 +975,33 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 102.87) (xy 119.38 102.87)
+			(xy 95.25 102.87) (xy 110.49 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e01d39e0-463b-4a5e-961e-215cc39d70c3")
+	)
+	(wire
+		(pts
+			(xy 146.05 97.79) (xy 149.86 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f395c466-5a6a-47d0-a0fc-a56b237136c7")
+	)
+	(wire
+		(pts
+			(xy 149.86 97.79) (xy 149.86 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fad7bf75-2aad-45d6-8099-55f5a1dabebe")
 	)
 	(global_label "GPIO48"
 		(shape input)
@@ -1083,8 +1052,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Logic_LevelTranslator:SN74LV1T34DBV")
-		(at 127 102.87 0)
+		(lib_id "SN74LV1T34DBVR:SN74LV1T34DBVRG4")
+		(at 128.27 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1093,9 +1062,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0e922a0f-decc-4733-a276-1ce370122cef")
+		(uuid "284a704f-9603-45dd-acfb-91a800b68e0e")
 		(property "Reference" "U4"
-			(at 140.97 96.4498 0)
+			(at 128.27 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1104,8 +1073,8 @@
 				)
 			)
 		)
-		(property "Value" "SN74LV1T34DBV"
-			(at 140.97 98.9898 0)
+		(property "Value" "SN74LV1T34DBVRG4"
+			(at 128.27 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1114,8 +1083,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 143.51 109.22 0)
+		(property "Footprint" "SN74LV1T34DBVR:SOT95P280X145-5N"
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1123,10 +1092,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lv1t34.pdf"
-			(at 116.84 107.95 0)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/SN74LV1T34DBVRG4_Texas_Instruments.pdf"
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1134,10 +1104,11 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(property "Description" "Single Power Supply, Single Buffer GATE, CMOS Logic, Level Shifter, SOT-23-5"
-			(at 127 102.87 0)
+		(property "Description" "Single Power Supply BUFFER Logic Level Shifter (no enable)"
+			(at 128.27 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1145,30 +1116,85 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify bottom)
 			)
 		)
-		(pin "4"
-			(uuid "8fa0948b-52c8-4f5e-9781-309c6aa66431")
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SN74LV1T34DBVRG4_Texas_Instruments.pdf"
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Texas Instruments"
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "SN74LV1T34DBVRG4"
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SOT-23-5 Texas Instruments"
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/SN74LV1T34DBVRG4/Texas+Instruments/view-part/"
+			(at 128.27 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
 		)
 		(pin "3"
-			(uuid "bcb525d7-1714-4493-9367-a352b4254ce6")
-		)
-		(pin "5"
-			(uuid "9cbbaf45-7857-47b1-b894-c2e5d5adee15")
+			(uuid "9b9e09b2-7c3a-4176-9f8d-f070f5c993db")
 		)
 		(pin "2"
-			(uuid "88bb85ae-ea9a-41d9-a642-75e014dd44c6")
+			(uuid "57e4cc99-1df0-4d27-80a8-70c4ea1db881")
 		)
 		(pin "1"
-			(uuid "d8847f95-0e9c-461a-9031-ce8ee7b8b1d8")
+			(uuid "ab7aa824-43f8-42aa-b025-ef82e112c1bd")
+		)
+		(pin "5"
+			(uuid "ce5891c0-1b16-4e77-a04b-2994f8dd3e90")
+		)
+		(pin "4"
+			(uuid "37c05c9a-891b-4ec8-90db-aca5e5b8e60a")
 		)
 		(instances
-			(project "LED and Neopixel"
-				(path "/09546373-3203-4cb7-944c-d4f0e89ad0c2"
-					(reference "U1")
-					(unit 1)
-				)
-			)
 			(project "Final"
 				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
 					(reference "U4")
@@ -1297,7 +1323,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
 			(at 162.56 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -1361,7 +1387,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 111.76 110.49 0)
+		(at 149.86 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1372,7 +1398,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab5b65ba-b2f7-449e-b550-068ef738d9ba")
 		(property "Reference" "C9"
-			(at 115.57 109.2199 0)
+			(at 153.67 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1383,7 +1409,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 115.57 111.7599 0)
+			(at 153.67 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1393,8 +1419,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 112.7252 114.3 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 150.8252 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1405,7 +1431,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 110.49 0)
+			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1416,7 +1442,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 111.76 110.49 0)
+			(at 149.86 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -2043,7 +2043,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 87.122 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -2360,7 +2360,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 101.092 115.57 90)
 			(hide yes)
 			(show_name no)
@@ -2448,7 +2448,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 166.0652 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -2500,38 +2500,6 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(group "USB_TYPEC"
-		(uuid "1208ac83-62da-4e9a-abbc-fa6a973d9922")
-		(members "07574a06-7a85-4b45-b243-62e873e7946c" "0cd83327-d94d-47ab-8cf8-73403b16e459"
-			"131f72d8-d733-4551-9b11-4f53bfef1415" "1d7ad74d-499b-4964-bda7-76263b68976b"
-			"1f101859-0d6e-469f-8093-3023e2e00c9f" "21375e3e-0bfa-46a1-9a3f-205ce0cd555e"
-			"228f871c-fc45-4fb8-9eaa-55801207c55a" "27bb395a-cc1c-46dd-ac61-2c23e8276f46"
-			"2d0ef9b7-1872-4a7f-bc23-6f1b584531bd" "31930544-ad5c-4b0c-a8e0-3a5cf1950316"
-			"31de626b-f724-4bdd-9f8d-4b1342f1e4a8" "33b5238c-a752-42a4-9289-6bbea355145b"
-			"349fd76f-6866-4856-bf0d-9f513ef5a457" "351ade25-2728-4c67-82e1-78edb27e4c2b"
-			"396753c1-1d9a-41e9-bc5c-2162f4dedfb4" "42fa56ac-aa80-4c32-a000-0131a2090069"
-			"4915fe23-f307-4175-80f6-3b8c0ec99832" "49300722-5b80-4eb7-8fc3-d86ae1d230e3"
-			"4ee678b3-0f43-404b-bd68-394de0e685e0" "5015bf07-2403-4af0-b7dc-88f485bde298"
-			"5a622482-b949-465a-b93e-d79e7020b787" "5dba2bd5-1e6d-4d1a-bd1d-c959eff486d1"
-			"613f8307-088d-4340-a841-838987891029" "64cfd186-97e3-4a89-b7df-b5238d2dc3c1"
-			"6a820dc9-4a95-4b46-96da-a5939145d5a2" "6f78601d-6521-4de4-8235-44f067efb400"
-			"71b5bbe8-737c-4333-bfd6-8956944d7d05" "734966bf-2ddb-4ee1-a87a-478bba06dfb8"
-			"75fd5b64-1972-4ba0-ab86-081eb292706c" "77302fc4-aac7-4441-ad53-cc899840e551"
-			"7800da92-7fce-4031-9492-8a6c7a24de11" "7cee3f93-cc13-401d-9494-8c99811bd449"
-			"891aa80c-adfb-4a4d-bcf8-f9dfa874c78c" "8b47ce97-e52e-44d8-a9ef-85369f524f03"
-			"8ee91a1c-06b6-442b-838e-6dec32822c19" "9500716c-70ae-4140-8e8f-b44fb9273c97"
-			"9761ed69-a18e-4988-982f-40d33ed3f86b" "99e5a106-7597-4138-9039-16db643da0d8"
-			"a1297a26-3c83-4023-be57-e46433223bc4" "a5c00c2d-a3c1-4052-811b-41ba7a403dbe"
-			"a738447e-a8ca-41e0-abc1-99400f12103a" "ac2a3212-76de-42d8-b100-3e1db9057d50"
-			"b216d158-64db-4e9a-aadf-e82a75574fc4" "bf6b57ff-5d4a-4e59-bb08-888acca9c3dd"
-			"c38268cc-1dfe-4ea0-82c6-a128f38dc197" "c5be33db-8888-4181-ba3b-c426253b2503"
-			"c7363736-b004-49a8-ba00-2e6162d1202e" "d14bdc23-72c6-4762-aa6e-a66cef0bc917"
-			"db0c9d5a-e4e7-4467-9ef5-ab2e74d3c273" "e4177337-5082-4370-bee8-6b7e97609fa7"
-			"e844596f-01ff-4c41-bb61-f833d7605637" "eb0e7442-9842-48ce-af2c-b0908087ac7c"
-			"fbea61e6-ad64-412c-aa96-e407b3b274f7" "fdc93057-b9ef-470a-b0ee-4194a81c32cb"
-			"fe4f62ea-9310-4c47-89fb-7a6c376622b8"
 		)
 	)
 	(sheet_instances
