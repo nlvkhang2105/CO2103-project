@@ -2153,7 +2153,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 166.0652 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2440,7 +2440,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 127.762 114.3 90)
 			(hide yes)
 			(show_name no)
@@ -2528,7 +2528,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.3452 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2702,7 +2702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PJ-102A_footprint:CUI_PJ-102A"
+		(property "Footprint" "PJ-102A:CUI_PJ-102A"
 			(at 76.2 97.79 0)
 			(hide yes)
 			(show_name no)

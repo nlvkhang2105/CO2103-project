@@ -2576,7 +2576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 104.902 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2647,7 +2647,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "RESET"
 			(at 110.49 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2738,7 +2738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.71 94.9452 0)
 			(hide yes)
 			(show_name no)
@@ -2899,7 +2899,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 121.412 74.93 90)
 			(hide yes)
 			(show_name no)
@@ -2970,7 +2970,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "BOOT"
 			(at 127 106.6799 90)
 			(show_name no)
 			(do_not_autoplace no)
