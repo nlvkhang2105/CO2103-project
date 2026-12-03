@@ -430,7 +430,7 @@
         "uuid": "1fad0274-bb10-4011-942c-21f86e0ee2c6"
       }
     ],
-    "used_designators": "#PWR1-4,A1\\-A3-8,A2\\-A4-6,A6\\-A4-6,C1,GROVE1-3,J1-5,R1-2",
+    "used_designators": "#PWR1-7,A1,A1\\-A1,A1\\-A3-8,A2\\-A2,A2\\-A4-6,A3\\-A3,A6\\-A4-6,C1,D10\\-D10,D4\\-D4,D6\\-D6,D8\\-D8,GROVE1-3,J1-5,R1-2",
     "variants": []
   },
   "sheets": [
