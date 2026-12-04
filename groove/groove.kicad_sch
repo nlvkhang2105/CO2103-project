@@ -964,12 +964,6 @@
 		)
 	)
 	(junction
-		(at 135.89 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "094f9f39-d33a-4806-90c6-0c37065581ca")
-	)
-	(junction
 		(at 104.14 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1028,6 +1022,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4492cf24-ad06-4fc2-9925-81b8042de05f")
+	)
+	(junction
+		(at 85.09 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a410056-7d36-4f9a-b92a-cd7f354387d8")
 	)
 	(junction
 		(at 60.96 80.01)
@@ -1090,10 +1090,10 @@
 		(uuid "93f3a03f-d298-472b-a5bf-2cdb730704ac")
 	)
 	(junction
-		(at 135.89 80.01)
+		(at 85.09 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "994305c6-338d-455a-b407-88cf0b6f8061")
+		(uuid "95dfed67-db8a-4618-8201-cb92fa50524d")
 	)
 	(junction
 		(at 152.4 93.98)
@@ -1144,10 +1144,22 @@
 		(uuid "cf25efc3-aced-4e86-b9c7-6f7bc04b0cfd")
 	)
 	(junction
+		(at 110.49 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d22e7a52-bd50-4322-a8a3-5fbfb64be9f9")
+	)
+	(junction
 		(at 69.85 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d23a3011-2cf2-4e6a-8f83-8dad2e22eed6")
+	)
+	(junction
+		(at 110.49 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5843c9c-3c48-4202-afd6-94cbaa5c5d4c")
 	)
 	(junction
 		(at 54.61 149.86)
@@ -1364,16 +1376,6 @@
 			(type default)
 		)
 		(uuid "1f7d42ff-265a-49b7-87a2-abba0fb79ab3")
-	)
-	(wire
-		(pts
-			(xy 135.89 50.8) (xy 152.4 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "21d796fa-4fb9-48d0-9fb0-6646540f2057")
 	)
 	(wire
 		(pts
@@ -2317,6 +2319,26 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 80.01) (xy 110.49 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da0dc3fa-bd4b-44b0-a262-478d285e0d02")
+	)
+	(wire
+		(pts
+			(xy 85.09 50.8) (xy 110.49 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db11ce53-c5e6-424d-a9bf-d6348f36233c")
+	)
+	(wire
+		(pts
 			(xy 81.28 35.56) (xy 87.63 35.56)
 		)
 		(stroke
@@ -2384,16 +2406,6 @@
 			(type default)
 		)
 		(uuid "e54b6d06-b77c-4299-b6ed-e87e84149387")
-	)
-	(wire
-		(pts
-			(xy 135.89 80.01) (xy 152.4 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e99e07d4-bf28-49a7-89bd-d091c2b73594")
 	)
 	(wire
 		(pts
@@ -2516,30 +2528,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "5V RAIL"
-		(shape input)
-		(at 152.4 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0a67fb06-1600-453f-8082-ed0069ff8204")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.6424 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)
@@ -3036,30 +3024,6 @@
 		(uuid "dd544251-ae5b-422b-90f3-0fe17af895a4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 121.3976 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "5V RAIL"
-		(shape input)
-		(at 152.3613 80.01 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e4298d13-5ed2-47fb-a780-d1127143eec2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.6037 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
