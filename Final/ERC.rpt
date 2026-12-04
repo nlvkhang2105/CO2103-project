@@ -1,25 +1,47 @@
-ERC report (2026-12-01T17:39:18, Encoding UTF8)
-Report includes: Warnings
+ERC report (2026-12-04T09:18:43, Encoding UTF8)
+Report includes: Errors
 
 ***** Sheet /Final/
-[lib_symbol_mismatch]: Symbol 'MP2338GTL-Z' doesn't match copy in library 'MP2338'
-    ; warning
-    @(4350 mils, 3250 mils): Symbol U2 [MP2338GTL-Z]
-[lib_symbol_mismatch]: Symbol 'PTPS2117DRLR' doesn't match copy in library 'TPS2117'
-    ; warning
-    @(5150 mils, 4150 mils): Symbol U3 [PTPS2117DRLR]
+[duplicate_reference]: Duplicate items #PWR01
+
+    ; error
+    @(3550 mils, 3900 mils): Symbol #PWR01 [GND]
+    @(3150 mils, 2350 mils): Symbol #PWR01 [GND]
+[duplicate_reference]: Duplicate items #PWR02
+
+    ; error
+    @(7450 mils, 3450 mils): Symbol #PWR02 [GND]
+    @(3100 mils, 5050 mils): Symbol #PWR02 [GND]
+[duplicate_reference]: Duplicate items #PWR05
+
+    ; error
+    @(3350 mils, 5000 mils): Symbol #PWR05 [GND]
+    @(3150 mils, 3500 mils): Symbol #PWR05 [GND]
+[duplicate_reference]: Duplicate items #PWR06
+
+    ; error
+    @(3450 mils, 4800 mils): Symbol #PWR06 [GND]
+    @(3150 mils, 5050 mils): Symbol #PWR06 [GND]
+[duplicate_reference]: Duplicate items #PWR07
+
+    ; error
+    @(4150 mils, 4650 mils): Symbol #PWR05 [GND]
+    @(3150 mils, 5750 mils): Symbol #PWR07 [GND]
 
 ***** Sheet /Microcontroller/
 
 ***** Sheet /5V step down/
-[pin_to_pin]: Pins of type Unspecified and Passive are connected
-    ; warning
-    @(5950 mils, 3350 mils): Symbol U2 Pin 7 [SS, Unspecified, Line]
-    @(6200 mils, 3550 mils): Symbol C6 Pin 1 [Passive, Line]
 
 ***** Sheet /Power select/
+[pin_to_pin]: Pins of type Output and Output are connected
+    ; error
+    @(5150 mils, 4250 mils): Symbol U3 Pin 2 [VOUT, Output, Line]
+    @(6750 mils, 4250 mils): Symbol U3 Pin 7 [VOUT, Output, Line]
 
 ***** Sheet /LED - Neopixel/
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(6350 mils, 3750 mils): Symbol D1 Pin 1 [VDD, Power input, Line]
 
 ***** Sheet /3.3V Regulator/
 
@@ -27,7 +49,9 @@ Report includes: Warnings
 
 ***** Sheet /USB Type-C/
 
- ** ERC messages: 3  Errors 0  Warnings 3
+***** Sheet /connectors/
+
+ ** ERC messages: 7  Errors 7  Warnings 0
 
  ** Ignored checks:
     - Global label only appears once in the schematic

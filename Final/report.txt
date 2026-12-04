@@ -1,0 +1,106 @@
+Info: Processing symbol 'R10:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D10-D1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R6:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'A0-A1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'D8-D2:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R7:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R8:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D8-D1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R9:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R5:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D6-D2:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R11:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R12:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D6-D1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R13:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R14:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D4-D2:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R16:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'J5:PJ-102A:CUI_PJ-102A'.
+Info: Processing symbol 'L1:Inductor_SMD:L_6.3x6.3_H3'.
+Info: Processing symbol 'Q1:Package_TO_SOT_SMD:SOT-23'.
+Info: Processing symbol 'J9:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'QWIIC_I2C1:PRT-14417:SPARKFUN_PRT-14417'.
+Info: Processing symbol 'J8:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R1:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'J7:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'J6:TYPE-C-31-M-12:HRO_TYPE-C-31-M-12'.
+Info: Processing symbol 'R15:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'J4:Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical'.
+Info: Processing symbol 'J3:Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical'.
+Info: Processing symbol 'J2:Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical'.
+Info: Processing symbol 'J1:Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical'.
+Info: Processing symbol 'R2:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'R3:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'D10-D2:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'R4:Resistor_SMD:R_0603_1608Metric'.
+Info: Processing symbol 'A6-A3:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'D4-D1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'C5:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C4:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C3:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C2:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C1:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'SW1:Button_Switch_SMD:SW_SPST_B3U-1000P'.
+Info: Processing symbol 'SW2:Button_Switch_SMD:SW_SPST_B3U-1000P'.
+Info: Processing symbol 'C6:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'U1:RF_Module:ESP32-S3-WROOM-1'.
+Info: Processing symbol 'U2:MP2338:SOT583_MP2338_MNP'.
+Info: Processing symbol 'A3-A2:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'U3:TPS2117:SOT-5X3-8_DRL_TEX'.
+Info: Processing symbol 'U4:SN74LV1T34DBVR:SOT95P280X145-5N'.
+Info: Processing symbol 'A2-A1:Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical'.
+Info: Processing symbol 'U5:Package_TO_SOT_SMD:SOT-223-3_TabPin2'.
+Info: Processing symbol 'U6:Package_TO_SOT_SMD:SOT-23-6'.
+Info: Processing symbol 'C8:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'D4:Diode_SMD:D_SOD-123'.
+Info: Processing symbol 'D3:SMBJ15A:DIOM4336X265N'.
+Info: Processing symbol 'D2:LED_SMD:LED_0805_2012Metric'.
+Info: Processing symbol 'D1:LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm'.
+Info: Processing symbol 'C19:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C18:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C17:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C16:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C15:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C14:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C13:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C12:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C11:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C10:Capacitor_SMD:C_1206_3216Metric'.
+Info: Processing symbol 'C9:Capacitor_SMD:C_0603_1608Metric'.
+Info: Processing symbol 'C7:Capacitor_SMD:C_1206_3216Metric'.
+Warning: No net found for component QWIIC_I2C1 pad S1 (no pin S1 in symbol).
+Warning: No net found for component QWIIC_I2C1 pad S2 (no pin S2 in symbol).
+Warning: No net found for component D8-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D6-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component A0-A1 pad MP (no pin MP in symbol).
+Warning: No net found for component A0-A1 pad MP (no pin MP in symbol).
+Warning: No net found for component A2-A1 pad MP (no pin MP in symbol).
+Warning: No net found for component A2-A1 pad MP (no pin MP in symbol).
+Warning: No net found for component A3-A2 pad MP (no pin MP in symbol).
+Warning: No net found for component A3-A2 pad MP (no pin MP in symbol).
+Warning: No net found for component A6-A3 pad MP (no pin MP in symbol).
+Warning: No net found for component A6-A3 pad MP (no pin MP in symbol).
+Warning: No net found for component D4-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D4-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D4-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D4-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D6-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D6-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component J9 pad MP (no pin MP in symbol).
+Warning: No net found for component D6-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D8-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D8-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D8-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D10-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D10-D1 pad MP (no pin MP in symbol).
+Warning: No net found for component D10-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component D10-D2 pad MP (no pin MP in symbol).
+Warning: No net found for component J7 pad MP (no pin MP in symbol).
+Warning: No net found for component J7 pad MP (no pin MP in symbol).
+Warning: No net found for component J8 pad MP (no pin MP in symbol).
+Warning: No net found for component J8 pad MP (no pin MP in symbol).
+Warning: No net found for component J9 pad MP (no pin MP in symbol).
+
+
+Info: Total warnings: 32, errors: 0.

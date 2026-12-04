@@ -627,12 +627,96 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey_Part_Number",
+          "name": "DigiKey_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": false,
-      "name": "Grouped By Value",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -731,9 +815,14 @@
         "filename": "usb_type-c.kicad_sch",
         "name": "USB Type-C",
         "uuid": "be6c48e0-0d64-4c01-8f61-b623c47e871c"
+      },
+      {
+        "filename": "connectors.kicad_sch",
+        "name": "connectors",
+        "uuid": "55f7feda-6ced-43ce-9153-fc1bce28fead"
       }
     ],
-    "used_designators": "#FLG1-3,#PWR1-14,C1-18,D1-4,J1-6,L1,Q1,R1-14,SW1-2,U1-6",
+    "used_designators": "#FLG1-4,#PWR1-18,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,J1-10,L1,Q1,QWIIC_I2C1,R1-16,SW1-2,U1-6",
     "variants": []
   },
   "sheets": [
@@ -768,6 +857,10 @@
     [
       "be6c48e0-0d64-4c01-8f61-b623c47e871c",
       "USB Type-C"
+    ],
+    [
+      "55f7feda-6ced-43ce-9153-fc1bce28fead",
+      "connectors"
     ]
   ],
   "text_variables": {},
