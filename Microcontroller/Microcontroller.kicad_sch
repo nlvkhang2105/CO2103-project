@@ -2046,7 +2046,7 @@
 		)
 		(uuid "fd218a08-b3dc-4066-bb56-98cffe8d857c")
 	)
-	(global_label "GPIO 18"
+	(global_label "GPIO 17"
 		(shape input)
 		(at 158.75 82.55 0)
 		(fields_autoplaced yes)
@@ -2622,7 +2622,7 @@
 			)
 		)
 	)
-	(global_label "GPIO 17"
+	(global_label "GPIO 18"
 		(shape input)
 		(at 158.75 85.09 0)
 		(fields_autoplaced yes)
