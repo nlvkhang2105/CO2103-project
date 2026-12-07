@@ -2675,7 +2675,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 50.8 119.38 180)
 		(fields_autoplaced yes)
@@ -2687,7 +2687,7 @@
 		)
 		(uuid "5facf0d2-a0bc-4f56-9164-d57f651ae6dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.0305 119.38 0)
+			(at 39.1062 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2771,7 +2771,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 50.8 50.8 180)
 		(fields_autoplaced yes)
@@ -2783,7 +2783,7 @@
 		)
 		(uuid "85b5fa0f-fa4c-4828-a752-c4864f4c6adc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.0305 50.8 0)
+			(at 39.1062 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2843,7 +2843,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 50.8 80.01 180)
 		(fields_autoplaced yes)
@@ -2855,7 +2855,7 @@
 		)
 		(uuid "97c35ccd-0b8d-4eb5-9361-d529aee8ed4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 32.0305 80.01 0)
+			(at 39.1062 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
