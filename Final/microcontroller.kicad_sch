@@ -1162,6 +1162,171 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "SW_Push_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RESET"
+				(at 0 3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" ""
+				(at 1.2699 3.81 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_1_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -1175,8 +1340,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 1.27 2.54 0)
+			(property "Reference" "BOOT"
+				(at 0 3.81 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1186,17 +1351,19 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SW_Push"
-				(at 0 -1.524 0)
+			(property "Value" "BOOT"
+				(at 1.2699 3.81 90)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Button_Switch_SMD:SW_SPST_B3U-1000P"
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2625,6 +2792,7 @@
 		)
 	)
 	(symbol
+		(lib_name "SW_Push_1")
 		(lib_id "Switch:SW_Push")
 		(at 106.68 106.68 270)
 		(unit 1)
@@ -2636,8 +2804,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d60a114-9381-4df1-9d0d-b2e1a47c8dc8")
-		(property "Reference" "SW1"
-			(at 110.49 105.4099 90)
+		(property "Reference" "RESET1"
+			(at 110.49 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2647,7 +2815,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RESET"
+		(property "Value" ""
 			(at 110.49 107.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2700,7 +2868,7 @@
 		(instances
 			(project "Final"
 				(path "/6a116a89-5e9d-499b-951e-424b27ff7fdf"
-					(reference "SW1")
+					(reference "RESET1")
 					(unit 1)
 				)
 			)
@@ -2959,8 +3127,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bbbea4a6-4313-4520-9106-b32abcdb7c05")
-		(property "Reference" "SW2"
-			(at 127 104.1399 90)
+		(property "Reference" "BOOT1"
+			(at 127 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2972,6 +3140,7 @@
 		)
 		(property "Value" "BOOT"
 			(at 127 106.6799 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3023,7 +3192,7 @@
 		(instances
 			(project "Final"
 				(path "/6a116a89-5e9d-499b-951e-424b27ff7fdf"
-					(reference "SW2")
+					(reference "BOOT1")
 					(unit 1)
 				)
 			)

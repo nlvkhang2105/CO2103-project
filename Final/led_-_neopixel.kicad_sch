@@ -18,26 +18,24 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D1"
-				(at 1.2701 -2.54 90)
+			(property "Reference" "D"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Value" "SS14"
-				(at -1.2699 -2.54 90)
+			(property "Value" "D"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
 			(property "Footprint" ""
@@ -207,8 +205,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R1"
-				(at 6.35 0 90)
+			(property "Reference" "R"
+				(at 2.032 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -217,8 +215,8 @@
 					)
 				)
 			)
-			(property "Value" "330"
-				(at 3.81 0 90)
+			(property "Value" "R"
+				(at 0 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -721,6 +719,127 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 161.29 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04b49ceb-e0bb-4c96-87a5-ba75d17b2bb0")
 	)
 	(no_connect
 		(at 168.91 106.68)
@@ -845,6 +964,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 161.29 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "19c9e8f2-ad40-40e4-b1ac-da3b6b0e8b19")
+		(property "Reference" "#FLG03"
+			(at 163.195 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 165.1 96.5199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30714cb2-5b16-4e8f-a49c-679aff0aa76e")
+		)
+		(instances
+			(project "Final"
+				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 123.19 106.68 90)
 		(unit 1)
@@ -856,7 +1054,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a927382-3742-4806-af85-eaf6ffae7f8e")
-		(property "Reference" "R11"
+		(property "Reference" "R3"
 			(at 123.19 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -876,7 +1074,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.19 108.458 90)
 			(hide yes)
 			(show_name no)
@@ -924,7 +1122,7 @@
 			)
 			(project "Final"
 				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
-					(reference "R11")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -942,7 +1140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bcdca02-b8ba-46e6-bf02-46dd6cc820aa")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 163.83 90.1699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -964,7 +1162,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 161.29 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1034,7 +1232,7 @@
 			)
 			(project "Final"
 				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -1052,7 +1250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b1090e77-b980-47a1-a2a0-f157f3ac671a")
-		(property "Reference" "D5"
+		(property "Reference" "D3"
 			(at 175.26 100.2598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1128,7 +1326,7 @@
 			)
 			(project "Final"
 				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
-					(reference "D5")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -1146,7 +1344,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7f98267-8f5f-4906-a2bc-8e536f36935c")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR08"
 			(at 85.09 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -1213,7 +1411,7 @@
 			)
 			(project "Final"
 				(path "/7d9959ee-e0b9-4da0-a0fa-d86f3aa358d2"
-					(reference "#PWR01")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
