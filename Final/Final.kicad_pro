@@ -164,7 +164,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.3,
+        "min_through_hole_diameter": 0.2,
         "min_track_width": 0.2,
         "min_via_annular_width": 0.05,
         "min_via_diameter": 0.4,
@@ -822,7 +822,7 @@
         "uuid": "55f7feda-6ced-43ce-9153-fc1bce28fead"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-18,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,J1-10,L1,Q1,QWIIC_I2C1,R1-16,SW1-2,U1-6",
+    "used_designators": "#FLG1-4,#PWR1-18,5V1,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,G1,I2C1-4,J1-10,L1,Q1,QWIIC_I2C1,R1-16,S1,SW1-2,U1-6",
     "variants": []
   },
   "sheets": [
