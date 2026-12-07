@@ -1322,7 +1322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31b080b0-64f7-4423-9d60-ad7b2a529fa2")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR04"
 			(at 77.47 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -1389,7 +1389,7 @@
 			)
 			(project "Final"
 				(path "/5375ee07-6025-46cc-a588-e67c3b0e89bf"
-					(reference "#PWR01")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)

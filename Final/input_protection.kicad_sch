@@ -2131,7 +2131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "13b0b7cf-5d69-4a2f-8ab2-41db10b63814")
-		(property "Reference" "C17"
+		(property "Reference" "C16"
 			(at 168.91 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2201,7 @@
 			)
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "C17")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -2418,7 +2418,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ce5f368-1b8c-45d9-81c5-7689f62ce35c")
-		(property "Reference" "R12"
+		(property "Reference" "R6"
 			(at 132.08 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2488,7 +2488,7 @@
 			)
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "R12")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -2506,7 +2506,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60521397-ff3e-4017-b04c-f84b6929ff7b")
-		(property "Reference" "C15"
+		(property "Reference" "C14"
 			(at 123.19 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2576,7 +2576,7 @@
 			)
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "C15")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -2594,7 +2594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70a14090-73c3-4ec5-9193-d5f49515ff21")
-		(property "Reference" "C16"
+		(property "Reference" "C15"
 			(at 156.21 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2664,7 +2664,7 @@
 			)
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "C16")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -2901,7 +2901,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9ed3e586-68cb-420a-b481-7f1ec94721ec")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 85.09 95.885 0)
 			(hide yes)
 			(show_name no)
@@ -2961,7 +2961,7 @@
 		(instances
 			(project "Final"
 				(path "/50128044-d9ad-4702-ae52-e9213bbe377f"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)

@@ -2176,7 +2176,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f78601d-6521-4de4-8235-44f067efb400")
-		(property "Reference" "R13"
+		(property "Reference" "R7"
 			(at 77.216 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2240,7 +2240,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R13")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -2493,7 +2493,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9761ed69-a18e-4988-982f-40d33ed3f86b")
-		(property "Reference" "R14"
+		(property "Reference" "R8"
 			(at 131.826 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +2557,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R14")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -2581,7 +2581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df65bd4c-7531-4892-bdfa-7175bdc5b880")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 173.99 83.185 0)
 			(hide yes)
 			(show_name no)
@@ -2641,7 +2641,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -2659,7 +2659,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4177337-5082-4370-bee8-6b7e97609fa7")
-		(property "Reference" "C18"
+		(property "Reference" "C17"
 			(at 171.45 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2723,7 +2723,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "C18")
+					(reference "C17")
 					(unit 1)
 				)
 			)

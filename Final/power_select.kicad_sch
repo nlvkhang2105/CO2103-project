@@ -1170,7 +1170,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fef1513-a1fa-4b7f-aef6-0d4ef492b553")
-		(property "Reference" "C8"
+		(property "Reference" "C7"
 			(at 194.31 116.8399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1234,7 +1234,7 @@
 		(instances
 			(project "Final"
 				(path "/76c7cdc2-9d7f-4aa3-9013-a639b31303cc"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -1258,7 +1258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3201f1d4-5363-4a0c-9792-2d49a4189751")
-		(property "Reference" "R10"
+		(property "Reference" "R4"
 			(at 133.35 115.5699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1322,7 +1322,7 @@
 		(instances
 			(project "Final"
 				(path "/76c7cdc2-9d7f-4aa3-9013-a639b31303cc"
-					(reference "R10")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -1346,7 +1346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a8b915d-46c9-42de-96c3-f1662f2965d5")
-		(property "Reference" "C7"
+		(property "Reference" "C6"
 			(at 101.6 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1410,7 +1410,7 @@
 		(instances
 			(project "Final"
 				(path "/76c7cdc2-9d7f-4aa3-9013-a639b31303cc"
-					(reference "C7")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -1518,7 +1518,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adc1a417-2a25-4bcc-8686-8a6d1fea91f4")
-		(property "Reference" "R9"
+		(property "Reference" "R3"
 			(at 124.714 104.902 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1580,7 +1580,7 @@
 		(instances
 			(project "Final"
 				(path "/76c7cdc2-9d7f-4aa3-9013-a639b31303cc"
-					(reference "R9")
+					(reference "R3")
 					(unit 1)
 				)
 			)
