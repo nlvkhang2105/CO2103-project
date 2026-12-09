@@ -7,7 +7,7 @@
 	(property "Reference" "REF**"
 		(at -2.38 0 180)
 		(layer "F.SilkS")
-		(uuid "9d1dab35-5053-4f61-9a51-30e7a46d097b")
+		(uuid "e3ed6e32-e8f8-4e44-b686-c39b37be54f5")
 		(effects
 			(font
 				(size 0.8 0.748031)
@@ -18,7 +18,7 @@
 	(property "Value" "SOT8"
 		(at 2.065 0 180)
 		(layer "F.Fab")
-		(uuid "f06ba03e-8aac-46f3-87b3-6ab8b5e6fbfa")
+		(uuid "a95d1607-6f44-4e1b-a681-a1d8758ea143")
 		(effects
 			(font
 				(size 0.748031 0.748031)
@@ -30,7 +30,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "e7895a8f-11cf-4c25-8df2-a19e5cca0363")
+		(uuid "4fa5b48a-b6c9-4bed-9ac4-c5f938dddf3b")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -41,7 +41,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "40b0ecf7-78e8-4432-811d-c9d6f99e9ab3")
+		(uuid "1da50397-1825-4d9b-8884-30af75bbcd0f")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -58,7 +58,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "a39d127e-e29e-46a8-a681-7d1a579e31e1")
+		(uuid "69d97141-d8e2-44a3-91bc-8873c11d3e40")
 	)
 	(fp_line
 		(start 1.1 -0.65)
@@ -68,7 +68,7 @@
 			(type solid)
 		)
 		(layer "F.SilkS")
-		(uuid "1a988f63-2657-45e5-8880-44f7619b57e7")
+		(uuid "e8cc8223-3ac2-4894-bfbe-4a0ed949495d")
 	)
 	(fp_circle
 		(center -1.6002 1.016)
@@ -79,63 +79,74 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "04521497-7cf5-4276-b7d5-436c5a356191")
+		(uuid "51543054-ac6c-4162-9717-0b1a62297052")
 	)
 	(pad "1" smd rect
 		(at -0.75 0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "feb7c271-03c8-434d-ad0a-8f231a6f05d7")
+		(uuid "ad428962-8de7-42eb-9630-1ff5c633e417")
 	)
 	(pad "2" smd rect
 		(at -0.25 0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "c04c3ba5-8710-4a42-9fda-5af14bef1108")
+		(uuid "675f65fd-bd7f-4f18-ab4c-3f03b6e8cc10")
 	)
 	(pad "3" smd rect
 		(at 0.25 0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "3672ba20-9a99-4cae-8d86-712ac3b3841e")
+		(uuid "b559bd0a-ea13-4a9f-882d-484911856c7e")
 	)
 	(pad "4" smd rect
 		(at 0.75 0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "29c5c652-72a1-4aac-aa7e-25141c7b5da7")
+		(uuid "1bd292c6-47ef-401e-951c-f32234e9a3df")
 	)
 	(pad "5" smd rect
 		(at 0.75 -0.76)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "c3ee08ce-b628-447b-922e-49d8c39fb0ec")
+		(uuid "d1bda27c-3132-4325-a75b-d331c409a3c8")
 	)
 	(pad "6" smd rect
 		(at 0.25 -0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "b95b7195-b4f8-4d3e-a2a7-22d096131a9e")
+		(uuid "ebf3c9a5-51e2-4635-9d11-e253f3e9faab")
 	)
 	(pad "7" smd rect
 		(at -0.25 -0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "d66fc0d5-bdd9-4a45-83d0-4dee434d450e")
+		(uuid "b5825930-4e37-4094-bcf3-c54835079e82")
 	)
 	(pad "8" smd rect
 		(at -0.75 -0.74)
 		(size 0.3 0.67)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_mask_margin 0.102)
-		(uuid "b08b6346-0ca8-4ac9-8b8d-66263b96e887")
+		(uuid "7df67509-c349-4e70-992b-842a3f1d0ddd")
 	)
 	(embedded_fonts no)
+	(model "/mnt/0213198a-5400-4a51-b45c-7deb3fffef7e/Documents/BK/Giáo trình/Electrical electronics circuit/Project/USB-DC power path/symbols/LM66200DRLR/LM66200DRLR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
 )

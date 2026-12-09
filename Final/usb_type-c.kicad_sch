@@ -1907,7 +1907,7 @@
 		)
 		(uuid "fdafc035-1443-4530-81fd-51ac8b3fdc1d")
 	)
-	(global_label "USB D+"
+	(global_label "USB_D+"
 		(shape input)
 		(at 182.88 90.17 0)
 		(fields_autoplaced yes)
@@ -1919,7 +1919,55 @@
 		)
 		(uuid "21375e3e-0bfa-46a1-9a3f-205ce0cd555e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.4852 90.17 0)
+			(at 193.5803 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "DN"
+		(shape input)
+		(at 139.7 83.82 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3f331ad6-e48b-4f73-b4f6-46b0752a3423")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 78.1392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "DP"
+		(shape input)
+		(at 132.08 105.41 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "43ab5240-542b-4e16-b032-12d56957029d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 99.7897 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1955,7 +2003,7 @@
 			)
 		)
 	)
-	(global_label "USB D-"
+	(global_label "USB_D-"
 		(shape input)
 		(at 182.88 80.01 0)
 		(fields_autoplaced yes)
@@ -1967,7 +2015,7 @@
 		)
 		(uuid "db0c9d5a-e4e7-4467-9ef5-ab2e74d3c273")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 193.4852 80.01 0)
+			(at 193.5803 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
