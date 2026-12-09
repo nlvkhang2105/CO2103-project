@@ -548,13 +548,56 @@
         "via_diameter": 0.6,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "name": "Power_3.3V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "wire_width": 20
+      },
+      {
+        "name": "Power_5V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "tuning_profile": "",
+        "wire_width": 39
       }
     ],
     "meta": {
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {},
+    "netclass_assignments": {
+      "3.3V LDO": [
+        "Power_3.3V"
+      ],
+      "5V DC": [
+        "Power_5V"
+      ],
+      "5V RAIL": [
+        "Power_5V"
+      ],
+      "6-12V": [
+        "Power_5V"
+      ],
+      "Net-(D1-K)": [
+        "Power_5V"
+      ],
+      "Net-(Q1-D)": [
+        "Power_5V"
+      ],
+      "Net-(U2-SW)": [
+        "Power_5V"
+      ],
+      "USB PWR": [
+        "Power_5V"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -822,7 +865,7 @@
         "uuid": "55f7feda-6ced-43ce-9153-fc1bce28fead"
       }
     ],
-    "used_designators": "#FLG1-7,#PWR1-20,5V1,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,BOOT1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,G1,I2C1-4,IC1,J1-10,L1,Q1,QWIIC_I2C1,R1-16,RESET1,S1,SW1-2,U1-6",
+    "used_designators": "#FLG1-7,#PWR1-20,5V1,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,AS2114H\\-3.3V1,BOOT1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,G1,I2C1-4,IC1-2,J1-10,L1,Q1,QWIIC_I2C1,R1-16,RESET1,S1,SW1-2,U1-6",
     "variants": []
   },
   "sheets": [

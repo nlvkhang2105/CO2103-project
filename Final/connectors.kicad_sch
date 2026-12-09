@@ -2468,7 +2468,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 78.74 116.84 180)
 		(fields_autoplaced yes)
@@ -2480,7 +2480,7 @@
 		)
 		(uuid "5facf0d2-a0bc-4f56-9164-d57f651ae6dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.9705 116.84 0)
+			(at 66.9511 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2564,7 +2564,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 78.74 48.26 180)
 		(fields_autoplaced yes)
@@ -2576,7 +2576,7 @@
 		)
 		(uuid "85b5fa0f-fa4c-4828-a752-c4864f4c6adc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.9705 48.26 0)
+			(at 66.9511 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2636,7 +2636,7 @@
 			)
 		)
 	)
-	(global_label "3.3V DC OUTPUT"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 78.74 77.47 180)
 		(fields_autoplaced yes)
@@ -2648,7 +2648,7 @@
 		)
 		(uuid "97c35ccd-0b8d-4eb5-9361-d529aee8ed4c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.9705 77.47 0)
+			(at 66.9511 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,7 +3004,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "153608a2-bed1-4519-a652-1b785fbac27f")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR014"
 			(at 72.39 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3071,7 +3071,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "#PWR019")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -3443,7 +3443,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "540265c1-1d5b-4483-bd4e-ed005bc9b821")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR012"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -3510,7 +3510,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "#PWR017")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -3619,7 +3619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7095de6f-e724-4fe1-827a-fb070c748ca0")
-		(property "Reference" "R9"
+		(property "Reference" "R8"
 			(at 83.82 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3689,7 +3689,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "R9")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -3707,7 +3707,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c662a0a-2895-4c60-b65b-f05f6df19588")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR015"
 			(at 72.39 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -3774,7 +3774,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "#PWR020")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -4439,7 +4439,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a87e6bf1-6adb-4dec-9e20-d83be60eb6b9")
-		(property "Reference" "R8"
+		(property "Reference" "R7"
 			(at 82.804 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4509,7 +4509,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "R8")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -4895,7 +4895,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fc8c83b5-c0ad-4056-989f-52df34fa286e")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR013"
 			(at 72.39 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4962,7 +4962,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "#PWR018")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)

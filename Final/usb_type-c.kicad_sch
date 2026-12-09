@@ -1979,6 +1979,41 @@
 			)
 		)
 	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 177.8 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "631e233b-186f-46c6-8641-ae680c2d4852")
+		(property "Netclass" "Power_5V"
+			(at 178.689 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 151.13 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 158.75 85.09 270)
@@ -1990,7 +2025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31930544-ad5c-4b0c-a8e0-3a5cf1950316")
-		(property "Reference" "U4"
+		(property "Reference" "U3"
 			(at 159.004 75.692 90)
 			(hide yes)
 			(show_name no)
@@ -2068,7 +2103,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "U4")
+					(reference "U3")
 					(unit 1)
 				)
 			)
@@ -2092,7 +2127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a622482-b949-465a-b93e-d79e7020b787")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR011"
 			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2153,7 +2188,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "#PWR016")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -2176,7 +2211,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f78601d-6521-4de4-8235-44f067efb400")
-		(property "Reference" "R6"
+		(property "Reference" "R5"
 			(at 77.216 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2240,7 +2275,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R6")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -2493,7 +2528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9761ed69-a18e-4988-982f-40d33ed3f86b")
-		(property "Reference" "R7"
+		(property "Reference" "R6"
 			(at 131.826 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2557,7 +2592,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R7")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -2581,7 +2616,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df65bd4c-7531-4892-bdfa-7175bdc5b880")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG05"
 			(at 173.99 83.185 0)
 			(hide yes)
 			(show_name no)
@@ -2641,7 +2676,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "#FLG06")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -2659,7 +2694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4177337-5082-4370-bee8-6b7e97609fa7")
-		(property "Reference" "C13"
+		(property "Reference" "C11"
 			(at 171.45 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2723,7 +2758,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "C13")
+					(reference "C11")
 					(unit 1)
 				)
 			)

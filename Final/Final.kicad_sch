@@ -2050,7 +2050,7 @@
 			)
 		)
 	)
-	(global_label "3.3V RAIL"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 90.17 73.66 90)
 		(fields_autoplaced yes)
@@ -2062,7 +2062,7 @@
 		)
 		(uuid "8da8d1c0-d8a0-49bf-8a29-07d55ed36b35")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.17 61.5082 90)
+			(at 90.17 61.8711 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2242,7 +2242,7 @@
 			)
 		)
 	)
-	(global_label "3.3V RAIL"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 77.47 81.28 180)
 		(fields_autoplaced yes)
@@ -2254,7 +2254,7 @@
 		)
 		(uuid "f874410f-6f81-41ef-a8f2-73af6de3993a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 65.3182 81.28 0)
+			(at 65.6811 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
