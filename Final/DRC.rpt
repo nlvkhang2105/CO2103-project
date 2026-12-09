@@ -1,125 +1,50 @@
 ** Drc report for Final.kicad_pcb **
-** Created on 2026-12-09T16:14:01 **
+** Created on 2026-12-09T21:03:55 **
 ** Report includes: Errors, Warnings **
 
-** Found 22 DRC violations **
+** Found 11 DRC violations **
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(126.4160 mm, 49.2000 mm): PTH pad 4 [GND] of J3
+    @(144.0000 mm, 76.0000 mm): PTH pad 4 [GND] of D8-D7
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
     @(144.0000 mm, 87.0000 mm): PTH pad 4 [GND] of D10-D9
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
     @(135.9500 mm, 65.0000 mm): PTH pad 4 [GND] of A2-A1
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(144.0000 mm, 65.0000 mm): PTH pad 4 [GND] of D6-D5
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(151.5000 mm, 54.0000 mm): PTH pad 4 [GND] of I2C1
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
     @(136.0000 mm, 76.0000 mm): PTH pad 4 [GND] of A3-A2
 [starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(107.4900 mm, 66.5750 mm): PTH pad S2 [GND] of J6
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    @(151.5000 mm, 76.0000 mm): PTH pad 4 [GND] of I2C3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 2 spokes connected to isolated island)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(151.5000 mm, 65.0000 mm): PTH pad 4 [GND] of I2C2
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    @(126.4160 mm, 49.2000 mm): PTH pad 4 [GND] of J3
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
     Local override; error
     @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(151.5000 mm, 87.0000 mm): PTH pad 4 [GND] of I2C4
-[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
-    Local override; error
-    @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-    @(135.9500 mm, 87.0000 mm): PTH pad 4 [GND] of A6-A3
-[footprint_type_mismatch]: Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD')
-    Local override; error
+    @(140.6400 mm, 97.4600 mm): PTH pad 6 [GND] of J1
+[lib_footprint_mismatch]: Footprint 'HRO_TYPE-C-31-M-12' does not match copy in library 'TYPE-C-31-M-12'
+    Local override; warning
     @(103.3200 mm, 62.2500 mm): Footprint J6
-[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7874 mm)
-    Rule: board setup constraints silk text height; warning
-    @(116.0000 mm, 88.3350 mm): Reference field of D4
-[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7480 mm)
-    Rule: board setup constraints silk text height; warning
-    @(123.6300 mm, 65.2400 mm): Reference field of IC1
 [lib_footprint_mismatch]: Footprint 'ESP32-S3-WROOM-1' does not match copy in library 'RF_Module'
     Local override; warning
-    @(112.8300 mm, 77.7500 mm): Footprint U1
-[lib_footprint_mismatch]: Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
-    Local override; warning
-    @(127.9400 mm, 97.4600 mm): Footprint J1
-[lib_footprint_mismatch]: Footprint 'PinSocket_1x06_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
-    Local override; warning
-    @(150.8000 mm, 97.4600 mm): Footprint J2
-[lib_footprint_mismatch]: Footprint 'PinSocket_1x10_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
-    Local override; warning
-    @(118.7960 mm, 49.2000 mm): Footprint J3
-[lib_footprint_mismatch]: Footprint 'PinSocket_1x08_P2.54mm_Vertical' does not match copy in library 'Connector_PinSocket_2.54mm'
-    Local override; warning
-    @(145.7200 mm, 49.2000 mm): Footprint J4
+    @(113.4400 mm, 77.9000 mm): Footprint U1
 [lib_footprint_mismatch]: Footprint 'CUI_PJ-102A' does not match copy in library 'PJ-102A'
     Local override; warning
-    @(107.0000 mm, 93.0000 mm): Footprint J5
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(100.0000 mm, 99.2380 mm): Segment on Edge.Cuts
-    @(99.9300 mm, 86.9500 mm): Segment of U1 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(100.0000 mm, 99.2380 mm): Segment on Edge.Cuts
-    @(99.9300 mm, 68.5500 mm): Segment of U1 on F.Silkscreen
-[silk_edge_clearance]: Silkscreen clipped by board edge
-    Rule: board setup constraints silk; warning
-    @(165.2780 mm, 100.0000 mm): Segment on Edge.Cuts
-    @(107.0000 mm, 100.5000 mm): Reference field of J5
+    @(106.5000 mm, 93.0000 mm): Footprint J5
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(141.0000 mm, 82.5000 mm): Via [GND] on F.Cu - B.Cu
 
-** Found 9 unconnected pads **
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.3200 mm, 57.9250 mm): PTH pad S3 [GND] of J6
-    @(164.5000 mm, 46.5000 mm): Zone 'GND plane' [GND] on B.Cu, priority 0
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(103.3200 mm, 66.5750 mm): PTH pad S4 [GND] of J6
-    @(107.4900 mm, 66.5750 mm): Track [GND] on F.Cu, length 0.7318 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(111.1032 mm, 65.0586 mm): Via [GND] on F.Cu - B.Cu
-    @(112.3250 mm, 66.0000 mm): Track [GND] on F.Cu, length 0.5794 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(111.1032 mm, 65.0586 mm): Via [GND] on F.Cu - B.Cu
-    @(108.9667 mm, 65.9577 mm): Track [GND] on F.Cu, length 0.5077 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(128.7750 mm, 90.9000 mm): Pad 4 [GND] of U2 on F.Cu
-    @(131.3747 mm, 86.3997 mm): Track [GND] on F.Cu, length 1.2724 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(131.6229 mm, 75.1229 mm): Track [GND] on F.Cu, length 0.8809 mm
-    @(131.3587 mm, 82.1163 mm): Track [GND] on F.Cu, length 1.2497 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(135.9500 mm, 54.0000 mm): Track [GND] on F.Cu, length 6.2267 mm
-    @(151.5000 mm, 54.0000 mm): Track [GND] on F.Cu, length 7.5000 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(135.9500 mm, 65.0000 mm): Track [GND] on F.Cu, length 8.0500 mm
-    @(134.2054 mm, 75.1229 mm): Track [GND] on F.Cu, length 0.5238 mm
-[unconnected_items]: Missing connection between items
-    Local override; error
-    @(144.0000 mm, 76.0000 mm): Track [GND] on F.Cu, length 8.0000 mm
-    @(134.2054 mm, 75.1229 mm): Track [GND] on F.Cu, length 0.5238 mm
+** Found 0 unconnected pads **
 
 ** Found 0 Footprint errors **
 

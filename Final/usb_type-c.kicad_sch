@@ -928,8 +928,8 @@
 			)
 			(symbol "TYPE-C-31-M-12_0_0"
 				(rectangle
-					(start -12.7 -12.7)
-					(end 12.7 12.7)
+					(start -12.7 12.7)
+					(end 12.7 -12.7)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -959,7 +959,7 @@
 				(pin power_in line
 					(at 17.78 10.16 180)
 					(length 5.08)
-					(name "VBUS"
+					(name "USB_PWR"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1069,7 +1069,7 @@
 					(at 17.78 10.16 180)
 					(length 5.08)
 					(hide yes)
-					(name "VBUS"
+					(name "USB_PWR"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1931,7 +1931,7 @@
 			)
 		)
 	)
-	(global_label "USB PWR"
+	(global_label "USB_PWR"
 		(shape input)
 		(at 182.88 85.09 0)
 		(fields_autoplaced yes)
@@ -1943,7 +1943,7 @@
 		)
 		(uuid "7adde906-b1ab-4a0d-8a63-d0eb08038f31")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 194.6342 85.09 0)
+			(at 194.7293 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1714,7 +1714,7 @@
 			)
 		)
 	)
-	(global_label "3.3V RAIL"
+	(global_label "3.3V LDO"
 		(shape input)
 		(at 199.39 67.31 0)
 		(fields_autoplaced yes)
@@ -1726,7 +1726,7 @@
 		)
 		(uuid "1f39699d-3b2a-4aba-ad12-a506c0f2b46b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 211.5418 67.31 0)
+			(at 211.1789 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
