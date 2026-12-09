@@ -2912,7 +2912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "113e13f3-ac06-4bde-86b4-61d0f27254ce")
-		(property "Reference" "D4-D1"
+		(property "Reference" "D4-D3"
 			(at 152.4 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2986,7 +2986,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "D4-D1")
+					(reference "D4-D3")
 					(unit 1)
 				)
 			)
@@ -3259,7 +3259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4ab3ca94-8ce8-492a-a700-7226064e03e4")
-		(property "Reference" "A6-A1"
+		(property "Reference" "A6-A3"
 			(at 80.01 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,7 +3333,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "A6-A1")
+					(reference "A6-A3")
 					(unit 1)
 				)
 			)
@@ -3528,7 +3528,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "59f81b27-6f35-4bde-b407-cd18d980155e")
-		(property "Reference" "A1-A1"
+		(property "Reference" "A1-A0"
 			(at 152.4 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3602,7 +3602,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "A1-A1")
+					(reference "A1-A0")
 					(unit 1)
 				)
 			)
@@ -3885,7 +3885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "884375b4-36a5-43e3-9714-8df2ef031494")
-		(property "Reference" "D10-D1"
+		(property "Reference" "D10-D9"
 			(at 80.01 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3959,7 +3959,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "D10-D1")
+					(reference "D10-D9")
 					(unit 1)
 				)
 			)
@@ -4163,7 +4163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a468205-2080-4152-bc2e-9134957cb7e2")
-		(property "Reference" "A3-A1"
+		(property "Reference" "A3-A2"
 			(at 104.14 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +4237,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "A3-A1")
+					(reference "A3-A2")
 					(unit 1)
 				)
 			)
@@ -4347,7 +4347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a65647cd-c703-4e03-8459-0a3172998771")
-		(property "Reference" "D6-D1"
+		(property "Reference" "D6-D5"
 			(at 128.27 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4421,7 +4421,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "D6-D1")
+					(reference "D6-D5")
 					(unit 1)
 				)
 			)
@@ -4619,7 +4619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc7bcf85-e34e-4029-a098-70992c32b2d7")
-		(property "Reference" "D8-D1"
+		(property "Reference" "D8-D7"
 			(at 104.14 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4693,7 +4693,7 @@
 			)
 			(project "Final"
 				(path "/55f7feda-6ced-43ce-9153-fc1bce28fead"
-					(reference "D8-D1")
+					(reference "D8-D7")
 					(unit 1)
 				)
 			)
