@@ -871,7 +871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 120.65 112.395 0)
 			(hide yes)
 			(show_name no)
