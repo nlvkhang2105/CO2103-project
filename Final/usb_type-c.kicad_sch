@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "a86df3a0-735d-484c-814e-07a563d3ae41")
 	(paper "A4")
+	(title_block
+		(title "UDB Type-C")
+		(date "2026-12-24")
+		(rev "3")
+		(company "Project YOLO UNO")
+		(comment 1 "Nguyễn Lâm Vĩnh Khang")
+		(comment 2 "Lê Quốc Bảo")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -2175,7 +2183,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a622482-b949-465a-b93e-d79e7020b787")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 62.23 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2236,7 +2244,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -2259,7 +2267,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f78601d-6521-4de4-8235-44f067efb400")
-		(property "Reference" "R5"
+		(property "Reference" "R7"
 			(at 77.216 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2323,7 +2331,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R5")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -2576,7 +2584,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9761ed69-a18e-4988-982f-40d33ed3f86b")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 131.826 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +2648,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -2664,7 +2672,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df65bd4c-7531-4892-bdfa-7175bdc5b880")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG06"
 			(at 173.99 83.185 0)
 			(hide yes)
 			(show_name no)
@@ -2724,7 +2732,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "#FLG05")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -2742,7 +2750,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4177337-5082-4370-bee8-6b7e97609fa7")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 171.45 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2806,7 +2814,7 @@
 		(instances
 			(project "Final"
 				(path "/be6c48e0-0d64-4c01-8f61-b623c47e871c"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)

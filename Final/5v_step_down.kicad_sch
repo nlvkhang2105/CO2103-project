@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "27423ffc-8f80-4f89-9621-9c112c174fb1")
 	(paper "A4")
+	(title_block
+		(title "5V Step Down")
+		(date "2026-12-24")
+		(rev "3")
+		(company "Project YOLO UNO")
+		(comment 1 "Nguyễn Lâm Vĩnh Khang")
+		(comment 2 "Lê Quốc Bảo")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -788,6 +796,12 @@
 		(uuid "1903ee72-56dc-4150-ac07-7565101e6491")
 	)
 	(junction
+		(at 196.85 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "322a364e-ec57-4447-be4f-babc807758bd")
+	)
+	(junction
 		(at 88.9 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -887,7 +901,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 90.17) (xy 208.28 90.17)
+			(xy 170.18 90.17) (xy 196.85 90.17)
 		)
 		(stroke
 			(width 0)
@@ -934,6 +948,16 @@
 			(type default)
 		)
 		(uuid "51a6c604-0eb9-43e1-9d78-714fc53ad073")
+	)
+	(wire
+		(pts
+			(xy 196.85 90.17) (xy 208.28 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "562896f6-a463-4074-91c7-d05ea6d10c86")
 	)
 	(wire
 		(pts
@@ -1754,6 +1778,84 @@
 			(project "Final"
 				(path "/5375ee07-6025-46cc-a588-e67c3b0e89bf"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 196.85 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cec4d771-7e8c-4663-9132-fc136ea9783b")
+		(property "Reference" "#FLG03"
+			(at 196.85 88.265 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 196.85 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 196.85 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1205195d-0813-42e4-ab26-fc4ea9f17d1d")
+		)
+		(instances
+			(project "Final"
+				(path "/5375ee07-6025-46cc-a588-e67c3b0e89bf"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)

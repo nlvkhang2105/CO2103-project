@@ -1,0 +1,90 @@
+%%{init: {
+  'theme': 'base',
+  'themeVariables': {
+    'background': '#FFFFFF',
+    'primaryColor': '#FFFFFF',
+    'primaryTextColor': '#111827',
+    'primaryBorderColor': '#374151',
+    'lineColor': '#374151',
+    'secondaryColor': '#F9FAFB',
+    'tertiaryColor': '#FFFFFF',
+    'fontFamily': 'Arial, Helvetica, sans-serif',
+    'fontSize': '13px'
+  },
+  'flowchart': {
+    'curve': 'basis',
+    'nodeSpacing': 38,
+    'rankSpacing': 60,
+    'htmlLabels': true
+  }
+}}%%
+
+flowchart LR
+    %% ===== LEFT: POWER & USB INPUTS =====
+    subgraph INPUTS ["1. Power & USB Inputs"]
+        direction TB
+        J5["<b>DC Barrel Jack (J5)</b><br/>PJ-102A"]
+        PROT["<b>Input Protection</b><br/>D5 SMBJ15A, Q1 PMOS<br/>D6 10V Zener, R6 47k"]
+        USBC["<b>USB Type-C</b><br/>TYPE-C-31-M-12<br/>R7/R8 5.1k CC"]
+        ESD["<b>ESD Protection</b><br/>USBLC6-2SC6, C12 1µF"]
+
+        J5 -->|"6–12 V DC<br/>≤ 2 A"| PROT
+        USBC -->|"USB 5 V<br/>≤ 500 mA (max 1.5 A)"| ESD
+        USBC <-->|"3.3 V Diff. Data<br/>USB 2.0 FS (12 Mbps)"| ESD
+    end
+
+    %% ===== CENTER-LEFT: POWER MANAGEMENT =====
+    subgraph PWR ["2. Power Management & Regulation"]
+        direction TB
+        BUCK["<b>5 V Buck Converter (U2)</b><br/>AP63205WU, L1 4.7 µH<br/>C2–C5 decoupling"]
+        OR["<b>Power Select (IC1)</b><br/>LM66200DRLR + D1 SS14<br/>Ideal Diode OR-ing"]
+        LDO["<b>3.3 V LDO (IC2)</b><br/>C6–C8, PowerLED1 (R5 330 Ω)"]
+    end
+
+    PROT -->|"6–12 V DC (protected)<br/>≤ 1.5 A"| BUCK
+    BUCK -->|"5.0 V DC<br/>≤ 2.0 A"| OR
+    BUCK -->|"5.0 V DC<br/>~0.5 A"| LDO
+    ESD -->|"USB_PWR 5 V<br/>≤ 500 mA"| OR
+
+    %% ===== CENTER: MCU CORE =====
+    subgraph MCU ["3. Microcontroller Core"]
+        direction TB
+        RST["<b>Reset & Boot</b><br/>RESET1 (R1 10k, C1 1 µF)<br/>BOOT1 (R2 10k, GPIO0)"]
+        ESP["<b>ESP32-S3-WROOM-1 (U1)</b><br/>Dual-Core LX7, Wi-Fi / BLE<br/>Logic Level: 3.3 V"]
+        RST -->|"3.3 V Digital<br/>Active-Low EN / IO0"| ESP
+    end
+
+    LDO -->|"3.3 V LDO<br/>~100–350 mA (Wi-Fi peak)"| ESP
+    ESD <-->|"USB_D+ / USB_D-<br/>USB 2.0 (3.3 V)"| ESP
+
+    %% ===== RIGHT: INDICATORS & I/O CONNECTORS =====
+    subgraph IO ["4. Indicators & External Connectors"]
+        direction TB
+        LED["<b>Status LED (D2)</b><br/>R3 330 Ω"]
+        NEO["<b>RGB NeoPixel (D4)</b><br/>WS2812B-2020<br/>D3 SS14, R4 330 Ω"]
+        HDR["<b>UNO Headers (J1–J4)</b><br/>Power, Analog, Digital/PWM<br/>UART (TX/RX)"]
+        GROVE["<b>Grove Ports (8x)</b><br/>4x Analog (A0–A4)<br/>4x Digital (D3–D10)"]
+        I2C["<b>I2C / Qwiic Bus</b><br/>I2C1, I2C2, I2C4, QWIIC<br/>4.7k Pull-ups"]
+        SERVO["<b>Servo Header (S1)</b><br/>5 V PWM Control"]
+    end
+
+    %% Power to peripherals
+    OR -->|"5V RAIL (~4.65 V after D3)<br/>~60 mA max"| NEO
+    OR -->|"5V RAIL<br/>≤ 1.0 A"| SERVO
+    OR -->|"5V RAIL (J1)<br/>≤ 1.0 A"| HDR
+    LDO -->|"3.3 V LDO<br/>≤ 100 mA"| I2C
+    LDO -->|"3.3 V LDO<br/>≤ 100 mA"| GROVE
+
+    %% Signal connections from MCU
+    ESP -->|"GPIO48, 3.3 V<br/>~3.5 mA (On/Off)"| LED
+    ESP -->|"GPIO45, 3.3 V<br/>800 kHz NZR (1-wire)"| NEO
+    ESP <-->|"3.3 V<br/>GPIO / PWM / ADC / UART"| HDR
+    ESP <-->|"3.3 V<br/>ADC1 / GPIO / PWM"| GROVE
+    ESP <-->|"3.3 V (100/400 kHz)<br/>I2C (SDA/SCL)"| I2C
+    ESP -->|"GPIO5, 3.3 V<br/>50 Hz PWM"| SERVO
+
+    %% Explicit white background styling for subgraphs
+    style INPUTS fill:#FFFFFF,stroke:#6B7280,stroke-width:1.2px,color:#111827
+    style PWR fill:#FFFFFF,stroke:#6B7280,stroke-width:1.2px,color:#111827
+    style MCU fill:#FFFFFF,stroke:#1D4ED8,stroke-width:1.6px,color:#111827
+    style IO fill:#FFFFFF,stroke:#6B7280,stroke-width:1.2px,color:#111827

@@ -274,7 +274,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -502,7 +502,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -627,7 +627,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "outputs/PCB/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -899,7 +899,7 @@
         "uuid": "55f7feda-6ced-43ce-9153-fc1bce28fead"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-18,5V1,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,C1-19,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,G1,I2C1-4,J1-10,L1,Q1,QWIIC_I2C1,R1-16,S1,SW1-2,U1-6",
+    "used_designators": "#FLG1-6,#PWR1-18,5V1,A1\\-A1,A2\\-A1,A3\\-A1,A6\\-A1,AP2114H\\-3.3\\-TRG1,BOOT1,C1-19,C_in1,D1-8,D10\\-D1-2,D4\\-D1-2,D6\\-D1-2,D8\\-D1-2,G1,I2C1-4,IC1-2,J1-10,L1,PowerLED1,Q1,QWIIC_I2C1,R1-16,RESET1,S1,SW1-2,U1-6",
     "variants": []
   },
   "sheets": [
