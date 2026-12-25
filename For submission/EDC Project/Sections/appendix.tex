@@ -1,0 +1,76 @@
+\definecolor{headerbg}{HTML}{F1F5F9}
+
+\begin{appendices}
+    \section{Bill of Materials (BOM)}
+        \begingroup
+        \small
+        \renewcommand{\arraystretch}{1.25}
+        \begin{longtable}{c 
+                          >{\raggedright\arraybackslash}p{4.8cm} 
+                          >{\raggedright\arraybackslash}p{7.8cm} 
+                          c}
+            \caption{Bill of Materials (BOM) for the Redesigned Yolo UNO Board}
+            \label{tab:bom_full} \\
+            \toprule
+            \rowcolor{headerbg}
+            \textbf{ID} & \textbf{Designator} & \textbf{Component / Part Number} & \textbf{QTY} \\
+            \midrule
+            \endfirsthead
+        
+            \multicolumn{4}{c}{{\bfseries \tablename\ \thetable{} -- continued from previous page}} \\
+            \toprule
+            \rowcolor{headerbg}
+            \textbf{ID} & \textbf{Designator} & \textbf{Component / Part Number} & \textbf{QTY} \\
+            \midrule
+            \endhead
+        
+            \midrule
+            \multicolumn{4}{r}{{Continued on next page}} \\
+            \endfoot
+        
+            \bottomrule
+            \endlastfoot
+        
+            1  & 5V1, G1, S1 & 1$\times$4 Pin Header, 2.54 mm (Servo GVS Interface) & 3 \\
+            2  & A1-A0, A2-A1, A3-A2, A6-A3, D4-D3, D6-D5, D8-D7, D10-D9, I2C1, I2C2, I2C3, I2C4 & 4-Pin Grove Connector (JST PH B4B-PH-K) & 12 \\
+            3  & BOOT1 & Tactile Push Button (Omron B3U-1000P) & 1 \\
+            4  & C1, C12 & Ceramic Capacitor, 1 $\mu$F (0603) & 2 \\
+            5  & C2, C7 & Ceramic Capacitor, 10 $\mu$F (1206) & 2 \\
+            6  & C3, C8, C9, C11 & Ceramic Capacitor, 0.1 $\mu$F (0603) & 4 \\
+            7  & C4, C5 & Ceramic Capacitor, 22 $\mu$F (1206) & 2 \\
+            8  & C6 & Ceramic Capacitor, 4.7 $\mu$F (0603) & 1 \\
+            9  & C10 & Ceramic Capacitor, 47 $\mu$F (1206) & 1 \\
+            10 & D1, D3 & Schottky Diode (SS14, SOD-123) & 2 \\
+            11 & D2 & Discrete Status LED (GPIO48 / D13) & 1 \\
+            12 & D4 & Addressable RGB LED (WS2812B-2020) & 1 \\
+            13 & D5 & TVS Protection Diode (SMBJ15A) & 1 \\
+            14 & D6 & Zener Diode, 10 V (SOD-123) & 1 \\
+            15 & IC1 & Ideal Diode / Power Mux IC (LM66200DRLR) & 1 \\
+            16 & IC2 & 3.3 V LDO Voltage Regulator (AP2114H-3.3TRG1) & 1 \\
+            17 & J1 & 1$\times$8 Female Pin Header, 2.54 mm (Power) & 1 \\
+            18 & J2 & 1$\times$6 Female Pin Header, 2.54 mm (Analog) & 1 \\
+            19 & J3 & 1$\times$10 Female Pin Header, 2.54 mm (Digital/PWM) & 1 \\
+            20 & J4 & 1$\times$8 Female Pin Header, 2.54 mm (Digital/PWM) & 1 \\
+            21 & J5 & DC Power Barrel Jack (CUI PJ-102A) & 1 \\
+            22 & J6 & USB Type-C Receptacle (HRO TYPE-C-31-M-12) & 1 \\
+            23 & L1 & Power Inductor, 4.7 $\mu$H (Bourns SRN4018) & 1 \\
+            24 & PowerLED1 & Discrete Power Indicator LED (3.3 V Rail) & 1 \\
+            25 & Q1 & P-Channel MOSFET (Reverse-Polarity Protection) & 1 \\
+            26 & QWIIC\_I2C1 & 4-Pin Qwiic I2C Connector (SparkFun PRT-14417) & 1 \\
+            27 & R1, R2 & Chip Resistor, 10 k$\Omega$ (0603) & 2 \\
+            28 & R3, R4, R5 & Chip Resistor, 330 $\Omega$ (0603) & 3 \\
+            29 & R6 & Chip Resistor, 47 k$\Omega$ (0603) & 1 \\
+            30 & R7, R8 & Chip Resistor, 5.1 k$\Omega$ (0603) & 2 \\
+            31 & R9, R10 & Chip Resistor, 4.7 k$\Omega$ (0603, I2C Pull-Up) & 2 \\
+            32 & RESET1 & Tactile Push Button (Omron B3U-1000P) & 1 \\
+            33 & U1 & Microcontroller Module (ESP32-S3-WROOM-1) & 1 \\
+            34 & U2 & 5 V Buck Converter IC (AP63205WU) & 1 \\
+            35 & U3 & USB ESD Protection Diode Array (USBLC6-2SC6) & 1 \\
+        \end{longtable}
+        \endgroup
+    \section{Schematic PDF}
+        \includepdf[nup=1x2, pages=-, scale=0.85]{graphics/Final.pdf}
+    \section{References}
+        \nocite{*}
+        \printbibliography[heading = none]
+\end{appendices}

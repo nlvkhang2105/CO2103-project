@@ -1,0 +1,150 @@
+\section{Design Software Tutorial (KiCad)} \label{tutorial}
+
+This section provides a step-by-step guide to designing the redesigned Yolo UNO board using \textbf{KiCad EDA}. The workflow covers environment setup, custom library management, schematic capture, PCB layout rules, differential pair routing, and manufacturing output generation so that any student can reproduce the hardware design from scratch.
+
+% ==============================================================================
+\subsection{Installation and Project Setup}
+
+\subsubsection{Software Version and Installation}
+The project is developed using \textbf{KiCad 10.0} (64-bit), an open-source Electronics Design Automation (EDA) suite.
+\begin{enumerate}
+    \item \textbf{Download:} Obtain the official installer for Windows, macOS, or Linux from \url{https://www.kicad.org/download/}. Ensure at least 6~GB of free disk space is available for the core binaries, built-in symbol/footprint libraries, and 3D models.
+    \item \textbf{Installation:} Run the installer with default component selections (Schematic Editor, PCB Editor, Gerber Viewer, and standard libraries).
+    \item \textbf{First-Time Initialization:} Launch KiCad and accept the default global symbol and footprint library tables when prompted.
+\end{enumerate}
+
+\subsubsection{Creating a Project and Folder Structure}
+To keep design files organized and portable across team members, initialize a structured workspace:
+\begin{enumerate}
+    \item Create the project folder.
+    \item Open KiCad Project Manager and select \textbf{File $\rightarrow$ New Project...} (or press \texttt{Ctrl+N}), for this project, we will choose the Arduino Uno template so that KiCad will provide a 
+    \item Name the project with the name of the design block (\texttt{e.g.,} 5V Step down, Groove ports) and save it inside the project directory. KiCad automatically generates the root project file (\texttt{.kicad\_pro}), schematic (\texttt{.kicad\_sch}), board layout (\texttt{.kicad\_pcb}) and put everything in a folder with the same name as the project name.
+    \item Create standardized subdirectories inside the project folder to store third-party assets and manufacturing outputs:
+\end{enumerate}
+
+\begin{verbatim}
+Project/
+|-- 5V Step down/
+    |-- 5V Step down.kicad_pro          # Main KiCad project configuration
+    |-- 5V Step down.kicad_sch          # Top-level schematic sheet
+    |-- 5V Step down.kicad_pcb          # KiCad-generated default
+    |-- datasheets/                     # Datasheets of components
+    |-- symbols/                        # Custom & third-party libraries
+    |   |-- 5V Step down.kicad_sym      # Custom schematic symbols
+    |   |-- 5V Step down.pretty/        # Custom PCB footprints (.kicad_mod)
+    `   `-- 3dmodels/                   # STEP/WRL 3D component models
+|-- USB-DC power path/
+|-- (other design block folders)...
+|-- Final/
+    |-- Arduino_MountingHole.pretty/    # Arduino Template with headers
+    |-- Final.kicad_pro                 # Main KiCad project configuration
+    |-- Final.kicad_sch                 # Top-level schematic sheet
+    `-- Final.kicad_pcb                 # Two-layer PCB layout file
+\end{verbatim}
+
+% ==============================================================================
+\subsection{Component Libraries}
+
+\subsubsection{Using Built-in Libraries}
+Standard passive components (0603/1206 resistors and capacitors), 2.54~mm pin headers, JST-PH 2.00~mm connectors, and the \texttt{ESP32-S3-WROOM-1} module are sourced directly from KiCad's official libraries (\texttt{Device}, \texttt{Connector\_JST}, and \texttt{RF\_Module}).
+
+\subsubsection{Importing Third-Party Symbols, Footprints, and 3D Models}
+Specialized ICs and connectors—such as the \texttt{AP63205WU} buck converter, \texttt{AP2114H-3.3TRG1} LDO, \texttt{LM66200DRLR} ideal diode power mux, \texttt{TYPE-C-31-M-12} USB receptacle, and \texttt{PRT-14417} Qwiic connector—are imported from \textbf{SnapEDA} or \textbf{LCSC/EasyEDA}:
+\begin{enumerate}
+    \item Download the KiCad archive (\texttt{.kicad\_sym}, \texttt{.kicad\_mod}, and \texttt{.step} 3D model) for the target part number and place the files into the local \texttt{libs/} folder.
+    \item Open \textbf{Preferences $\rightarrow$ Manage Symbol Libraries...}, switch to the \textbf{Project Specific Libraries} tab, and add \texttt{\$\{KIPRJMOD\}/libs/Yolo\_UNO.kicad\_sym}.
+    \item Open \textbf{Preferences $\rightarrow$ Manage Footprint Libraries...}, switch to \textbf{Project Specific Libraries}, and add the \texttt{\$\{KIPRJMOD\}/libs/Yolo\_UNO.pretty} folder.
+    \item Open the footprint in the \textbf{Footprint Editor}, select \textbf{Footprint Properties $\rightarrow$ 3D Models}, link the \texttt{.step} file using the relative path \texttt{\$\{KIPRJMOD\}/libs/3dmodels/}, and align its X/Y/Z offset and rotation.
+\end{enumerate}
+
+\subsubsection{Creating a Custom Component}
+If a part (such as a specific P-channel MOSFET or custom header) is unavailable online, create it manually:
+\begin{enumerate}
+    \item Launch the \textbf{Symbol Editor}, select the project library, and click \textbf{New Symbol} (\texttt{Ctrl+N}).
+    \item Draw the graphical body using the rectangle tool and place pins (\texttt{P}) with accurate pin numbers, names, and electrical types (\textit{Power Input}, \textit{Bidirectional}, \textit{Passive}).
+    \item Open \textbf{Symbol Properties} (\texttt{E}) to assign the default \texttt{Footprint} field and attach the manufacturer \texttt{Datasheet} URL.
+\end{enumerate}
+
+
+% ==============================================================================
+\subsection{Drawing the Schematic}
+
+\subsubsection{Placing Parts, Wiring, and Power Ports}
+Open the \textbf{Schematic Editor} to capture the circuit blocks (Power Input Protection, 5~V Buck Regulation, 3.3~V LDO, USB-C Interface, ESP32-S3 Core, and Arduino/JST Headers):
+\begin{enumerate}
+    \item Press \texttt{A} to add symbols, \texttt{R} to rotate, and \texttt{M} to move components onto the sheet.
+    \item Press \texttt{W} to draw electrical wires connecting component pins. Place \textbf{No-Connection flags} (\texttt{Q}) on all unused MCU pins (such as unused GPIOs on \texttt{ESP32-S3-WROOM-1}) to prevent false floating-pin warnings.
+    \item Press \texttt{P} to place global power symbols (\texttt{+12V}, \texttt{+5V}, \texttt{+3V3}, and \texttt{GND}) so power rails connect cleanly without cluttering the schematic with long wires.
+    \item Press \texttt{L} to place \textbf{Net Labels} for local signals (e.g., \texttt{GPIO06}, \texttt{GPIO12}, \texttt{USB\_D+}, \texttt{USB\_D-}). Ensure differential USB nets follow consistent naming (\texttt{USB\_D+} and \texttt{USB\_D-}) so KiCad recognizes them as a differential pair.
+\end{enumerate}
+
+\subsubsection{Hierarchical Sheets, Annotation, and Running ERC}
+\begin{enumerate}
+    \item \textbf{Multi-Sheet Organization:} For complex designs, use \textbf{Place $\rightarrow$ Add Hierarchical Sheet} (\texttt{S}) to separate the Power Supply subsystem from the Microcontroller and I/O Connectors, linking signals via \textbf{Hierarchical Labels} (\texttt{H}).
+    \item \textbf{Component Annotation:} Click \textbf{Tools $\rightarrow$ Annotate Schematic...} to automatically assign unique designators (\texttt{R1--R8}, \texttt{C1--C11}, \texttt{U1--U3}, \texttt{J1--J6}).
+    \item \textbf{Electrical Rules Check (ERC):} Open \textbf{Inspect $\rightarrow$ Electrical Rules Checker} and click \textbf{Run ERC}. Verify that there are zero errors (such as shorted power outputs, missing input drivers without \texttt{PWR\_FLAG}, or unconnected pins) before proceeding to PCB layout.
+\end{enumerate}
+
+% ==============================================================================
+\subsection{Moving to PCB}
+
+\subsubsection{Footprint Assignment and Updating the PCB}
+\begin{enumerate}
+    \item In the Schematic Editor, open \textbf{Tools $\rightarrow$ Assign Footprints...} to confirm every schematic symbol maps to its exact physical package (e.g., \texttt{0603} for decoupling capacitors, \texttt{1206} for bulk 10--47~$\mu$F capacitors, and \texttt{PinSocket\_1x08}/\texttt{1x10} for Arduino headers).
+    \item Switch to the \textbf{PCB Editor} and click \textbf{Tools $\rightarrow$ Update PCB from Schematic...} (\texttt{F8}). Review the change summary and click \textbf{Update PCB} to import all footprints and ratsnest airwires onto the canvas.
+\end{enumerate}
+
+\subsubsection{Configuring Board Stackup and Design Rules}
+Open \textbf{File $\rightarrow$ Board Setup...} to configure manufacturing constraints for a standard 2-layer 1.6~mm FR4 PCB:
+\begin{itemize}
+    \item \textbf{Constraints:} Set minimum track width to \texttt{0.2~mm} (approx. 8~mil), minimum clearance to \texttt{0.2~mm}, and minimum via size/drill to \texttt{0.6~mm / 0.3~mm}.
+    \item \textbf{Net Classes:} Define distinct net classes under \textbf{Design Rules $\rightarrow$ Net Classes}:
+    \begin{itemize}
+        \item \texttt{Default}: \texttt{0.25~mm} track width for general GPIO and I2C signals.
+        \item \texttt{Power}: \texttt{0.6~mm -- 1.0~mm} track width for \texttt{+12V}, \texttt{+5V}, and \texttt{+3V3} rails.
+        \item \texttt{USB\_Diff}: \texttt{0.25~mm} width and \texttt{0.15~mm} gap for the \texttt{USB\_D+}/\texttt{USB\_D-} differential pair.
+    \end{itemize}
+\end{itemize}
+
+% ==============================================================================
+\subsection{Placement and Routing}
+
+\subsubsection{Component Placement Strategy}
+\begin{enumerate}
+    \item \textbf{Antenna Keep-Out Zone:} Place the \texttt{ESP32-S3-WROOM-1} module (\texttt{U1}) along the board edge so its PCB trace antenna overhangs or sits inside a copper-free \textbf{Keep-Out Zone} across both \texttt{F.Cu} and \texttt{B.Cu} layers to prevent RF attenuation.
+    \item \textbf{Power Stage Grouping:} Group the buck converter (\texttt{U2}), inductor (\texttt{L1}), and input/output capacitors (\texttt{C2}, \texttt{C4}, \texttt{C5}) tightly together to minimize high-frequency switching loops.
+    \item \textbf{Decoupling \& ESD Placement:} Place 100~nF bypass capacitors (\texttt{C3}, \texttt{C7}, \texttt{C8}, \texttt{C10}) immediately adjacent to IC power pins, and position the \texttt{USBLC6-2SC6} ESD protection IC (\texttt{U3}) directly between the USB-C connector (\texttt{J6}) and the ESP32-S3 USB pins.
+\end{enumerate}
+
+\subsubsection{Routing, Differential Pairs, Vias, and Copper Pour}
+\begin{enumerate}
+    \item \textbf{Interactive Routing:} Press \texttt{X} to route single-ended traces on the top layer (\texttt{F.Cu}, red) and press \texttt{V} to insert a via and transition to the bottom layer (\texttt{B.Cu}, blue). Always use $45^\circ$ corners rather than $90^\circ$ bends.
+    \item \textbf{USB Differential Pair Routing:} Press \texttt{6} (\textbf{Route $\rightarrow$ Route Differential Pair}) to route \texttt{USB\_D+} and \texttt{USB\_D-} together from \texttt{J6} through \texttt{U3} to pins 14 and 13 of \texttt{U1}, verifying polarity alignment before connecting. Use \texttt{7} (\textbf{Tune Differential Pair Skew}) to match trace lengths.
+    \item \textbf{Ground Plane Pour:} Select \textbf{Add Filled Zone} (\texttt{Ctrl+Shift+Z}), draw a polygon enclosing the board outline on both \texttt{F.Cu} and \texttt{B.Cu}, assign both zones to the \texttt{GND} net, and press \texttt{B} to fill. Add \texttt{GND} stitching vias around the board perimeter and near high-speed ICs.
+    \item \textbf{Design Rule Check (DRC):} Open \textbf{Inspect $\rightarrow$ Design Rules Checker} and click \textbf{Run DRC}. Resolve all clearance, track width, silkscreen overlap, and unconnected item warnings until both \textbf{Violations} and \textbf{Unconnected Items} report \texttt{0}.
+\end{enumerate}
+% ==============================================================================
+\subsection{Exporting Results}
+
+Once the PCB passes DRC with zero errors, generate the required documentation and manufacturing files into the \texttt{fabrication/} folder:
+
+\begin{enumerate}
+    \item \textbf{Gerber and Drill Files (for PCB Fabrication):}
+    \begin{itemize}
+        \item Open \textbf{File $\rightarrow$ Fabrication Outputs $\rightarrow$ Gerbers (.gbr)...}.
+        \item Select the essential layers: \texttt{F.Cu}, \texttt{B.Cu}, \texttt{F.Paste}, \texttt{B.Paste}, \texttt{F.Silkscreen}, \texttt{B.Silkscreen}, \texttt{F.Mask}, \texttt{B.Mask}, and \texttt{Edge.Cuts}. Click \textbf{Plot}.
+        \item Click \textbf{Generate Drill Files...}, select \textbf{Excellon} format with millimeters, and click \textbf{Generate Drill File}. Compress all \texttt{.gbr} and \texttt{.drl} files into a single \texttt{.zip} archive for fabrication houses (e.g., JLCPCB).
+    \end{itemize}
+    \item \textbf{Bill of Materials (BOM):}
+    \begin{itemize}
+        \item In the PCB Editor, select \textbf{File $\rightarrow$ Fabrication Outputs $\rightarrow$ BOM...} to export a clean \texttt{.csv} file grouped by component value and footprint (\texttt{Reference}, \texttt{Value}, \texttt{Footprint}, \texttt{Qty}).
+    \end{itemize}
+    \item \textbf{Schematic PDF:}
+    \begin{itemize}
+        \item In the Schematic Editor, select \textbf{File $\rightarrow$ Plot $\rightarrow$} then configure the settings to export a searchable vector PDF of all schematic sheets and where to save them.
+    \end{itemize}
+    \item \textbf{3D Renders:}
+    \begin{itemize}
+        \item In the PCB Editor, press \texttt{Alt+3} to open the \textbf{3D Viewer}. Configure realistic solder mask colors (green/blue) and raytracing lighting, then select \textbf{File $\rightarrow$ Export Current View as PNG...} to capture top and isometric views of the assembled board.
+    \end{itemize}
+\end{enumerate}

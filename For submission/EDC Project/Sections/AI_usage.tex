@@ -1,0 +1,20 @@
+\section{AI usage log}
+
+\begin{table}[H]
+\centering
+\caption{AI usage log}
+\label{tab:ai_usage_log}
+\small
+\renewcommand{\arraystretch}{1.4}
+\makebox[\textwidth][c]{%
+\begin{tabularx}{1.15\textwidth}{|c|p{1.6cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
+\hline
+\textbf{\#} & \textbf{Tool} & \textbf{Purpose} & \textbf{Prompt summary} & \textbf{Result obtained} & \textbf{Verification method} \\ \hline
+1 & Gemini & Finding suitable components and footprints & Compare between components listed in the prompts and generate a comparison table, find footprints for symbols & Components and footprints selected and used in schematics and PCB layout & Checked datasheets to ensure AI doesn't hallucinate numbers and verified websites for footprints and symbols \\ \hline
+2 & Gemini & Calculations review & Review calculations in the report and in the process of drawing the schematic & Corrections received and fixed in time & Referenced formulas with the lecturer's slides and reviewed both AI's and humans' calculation steps \\ \hline
+3 & Gemini & Block diagram drawing & Using the schematics files, draw a block diagram & A complete block diagram & Checked with schematics to ensure accuracy \\ \hline
+\end{tabularx}%
+}
+\end{table}
+
+Throughout this project, AI proved to be a very helpful assistant for our team. It significantly supported us in catching errors during our calculations and reduced the time and effort needed to search for suitable schematic symbols and PCB footprints. However, we also observed a clear limitation: the AI occasionally hallucinated numerical values, as well as incorrect symbols and footprints, which meant its outputs could not be trusted blindly. From this experience, our key takeaway is that whenever using AI in engineering work, every result must be carefully double-checked. We need to cross-verify information using reliable non-AI sources—such as official datasheets, manufacturer websites, and lecture slides—and perform our own manual verification before finalizing any design or report.

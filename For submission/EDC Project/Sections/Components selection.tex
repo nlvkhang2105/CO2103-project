@@ -1,0 +1,140 @@
+\section{Components Selection}
+
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{5pt}
+\begin{xltabular}{\textwidth}{l >{\raggedright\arraybackslash}p{2.9cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X}
+
+\caption{\textbf{Components and Details}} \label{tab:pcb_design_rules} \\
+\toprule
+\textbf{Blocks} & \textbf{Component / Part number} & \textbf{Key parameters} & \textbf{Reason for choice} \\
+\midrule
+\endfirsthead
+
+\multicolumn{4}{c}{\textit{(Continued from previous page)}} \\
+\toprule
+\textbf{Blocks} & \textbf{Component / Part number} & \textbf{Key parameters} & \textbf{Reason for choice} \\
+\midrule
+\endhead
+
+\midrule
+\multicolumn{4}{r}{\textit{(Continued on next page...)}} \\
+\endfoot
+
+\bottomrule
+\endlastfoot
+
+Input protection & 
+TVS diode (SMBJ15A) 
+& 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item Reverse standoff voltage: $V_{R} = 15 V$ 
+    \item Peak pulse power: $P_{PPM} = 600 W$
+\end{itemize}
+& 
+Provides overvoltage/ESD transient protection for the 6–12 V DC input rail; $V_{R} = 15\text{ V}$ stays off during normal operation while $P_{PPM} = 600\text{ W}$ safely absorbs high-energy surges. \\
+
+Input protection & 
+P-MOSFET (AO3401A) 
+& 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item $V_{DS} = -30 V$ 
+    \item $I_D = -4 A \text{ at } V_{GS} = -10 V$ 
+    \item $R_{DS (on)} < \qty{50}{\milli\ohm} \text{ at } V_{GS} = -10 V$ 
+    \item $V_{GS (max)} = \pm 12V$ 
+    \item $V_{GS (th)} = -0.9V$
+\end{itemize}
+&
+Enables low-loss reverse polarity protection ($R_{DS(\text{on})} < 50\text{ m}\Omega$, avoiding diode voltage drop and heat); $V_{DS} = -30\text{ V}$ and $I_D = -4\text{ A}$ provide ample margin, while a 10 V Zener diode protects its $\pm 12\text{ V}$ $V_{GS(\text{max})}$ rating. \\
+
+5V step-down & AP63205WU-7 & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item $V_{in}$ 3.8V to 32V
+    \item 2A Continuous Output Current
+    \item Fixed $V_{out}$ at 5V
+\end{itemize} & 
+Chosen mainly for a newer design with a wide input voltage range, adequate continuous current, small package and enhanced EMI protection \\
+
+USB/DC power-path & LM66200DRLR & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item Input voltage range: 1.6 V to 5.5 V
+    \item Maximum continuous current: 2.5 A
+    \item Automatic diode switchover
+\end{itemize} & 
+The LM66200 uses automatic diode mode to prioritize the highest voltage supply and pass it through to the output, with reverse-current protection. \\
+
+3.3V regulator & AP2114H-3.3TRG1 & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item LDO rated: $\qty{1}{\ampere}$
+    \item Dropout voltage: $\qty{450}{\milli\volt}$
+    \item Quiescent current: $\qty{65}{\micro\ampere}$
+    \item Maximum supply voltage: $\qty{6.5}{\volt}$
+\end{itemize} & 
+Provides a low dropout voltage and quiescent current so that it can help preventing the bronwout resets during ESP32-S3 Wi-Fi current at peak and ensuring the stability with low-ESR ceramic output capacitors.\\
+
+Microcontroller & ESP32-S3-WROOM-1 & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item 16MB flash memory and 8MB PSRAM
+\end{itemize} & Higher memory storage allows for more programming flexibility and suitable for students' unoptimized code \\
+
+USB Type-C/ESD & USB Type-C (TYPE-C-31-M-2)
+& 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{0pt}]
+    \item Current rating: $\qty{5}{\ampere}$
+    \item Voltage rating: $\qty{20}{\volt}$
+    \item Connector type: 24-pin USB Type-C Female Receptacle, horizontal mounting (SMD pads + through-hole mechanical shield tabs)
+    \item Supported interface: USB 2.0 (D+/D- up to 480 Mbps), USB 3.1/3.2 pinout, with independent CC1 and CC2 configuration pins
+\end{itemize}
+& 
+Selected for its reversible plug orientation, high current capability, and wide availability in standard KiCad/JLCPCB libraries.\\
+
+USB Type-C + ESD & ESD (USBLC6-2SC6)
+&
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{0pt}]
+    \item Package: SOT23-6L (6-pin surface-mount, compact footprint $\le 9\text{ mm}^2$)
+    \item Reverse stand-off voltage ($V_{RM}$): 5.25 V 
+    \item Breakdown voltage $V_{BR} = 6\text{ V}$ min
+    \item Line Capacitance: 2.5 pF typical / 3.5 pF max ($C_{I/O-GND}$) and 1.2 pF typical / 1.7 pF max ($C_{I/O-I/O}$)
+    \item ESD Immunity Standard: IEC 61000-4-2 Level 4 ($\pm 15\text{ kV}$ air discharge, $\pm 8\text{ kV}$ contact discharge)
+    \item Leakage Current ($I_{RM}$): 150 nA max
+    \item Clamping Voltage ($V_{CL}$): 12 V max at $I_{PP} = 1\text{ A}$ ($8/20\ \mu\text{s}$); 17 V max at $I_{PP} = 5\text{ A}$ ($8/20\ \mu\text{s}$)
+\end{itemize}
+&
+Because the ESP32-S3 connects directly to the USB port via its native USB PHY (GPIO19/GPIO20) without an external USB-to-UART bridge, dedicated ESD protection is essential against electrostatic transients during hot-plugging. It protects both differential data lines (D+/D-) and the 5 V VBUS rail in a single compact SOT23-6L package, meets IEC 61000-4-2 Level 4, has ultra-low capacitance, preserve USB 2.0 signal integrity.\\
+
+LED / NeoPixel & WS2182B & \begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{0pt}]
+    \item Control circuit and RGB chip are integrated in a package of 2020 components, form a complete control of pixel point.
+    \item Each pixel of the three primary color can achieve 256 brightness display, completed 16777216 color full color display
+\end{itemize} & Smaller package so that it is easier to layout PCB \\
+
+Connectors & 4-pin grove & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item 2 mm pitch 
+    \item Pin layout: SIG1 (SCL), SIG2 (SDA), VCC, GND 
+\end{itemize}
+& Chosen for plug-and-play compatibility with the Yolo UNO/OhStem and Seeed Grove ecosystem. Its keyed 2.0 mm housing prevents reverse-polarity insertion and accidental short circuits during student prototyping. \\
+
+Connectors & QWIIC port & 
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item 2 mm pitch 
+    \item Pin layout: GND, 3.3 V, SDA, SCL 
+    \item Daisy-chainable 
+    \item 3.3 V input only 
+    \item 1 mm pitch
+\end{itemize}
+& Chosen to support multiple sensors and displays over a single shared 2-wire bus using unique device addresses, minimizing ESP32-S3 GPIO usage while maintaining reliable signal rise times via dedicated 3.3 V pull-up resistors. \\
+
+Connectors & Grove I2C &
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item 2 mm pitch 
+    \item Pin layout: SIG1 (SCL), SIG2 (SDA), VCC, GND 
+    \item Daisy-chainable 
+\end{itemize}
+& Chosen to support multiple sensors and displays over a single shared 2-wire bus using unique device addresses, minimizing ESP32-S3 GPIO usage while maintaining reliable signal rise times via dedicated 3.3 V pull-up resistors. \\
+
+Connectors & Servo header &
+\begin{itemize}[leftmargin=*, nosep, before=\vspace{-0.6\baselineskip}, after=\vspace{-\baselineskip}]
+    \item 2.54 mm pitch 
+    \item 3-pin male pin header (GVS: GND, 5V, SIG), single-row through-hole
+\end{itemize}
+& Chosen to directly mate with standard hobby servo plugs (such as TowerPro SG90) without adapters. Its 2.54 mm pitch provides sturdy mechanical mounting, high current capacity, and dedicated 5 V routing alongside a bulk capacitor (470 µF) to handle motor start-up spikes. \\
+\end{xltabular}
